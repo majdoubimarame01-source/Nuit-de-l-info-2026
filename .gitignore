@@ -1,5 +1,4 @@
 node_modules/
-qa/results/
 .env
 .env.*
-!.env.example
+qa/results/

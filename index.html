@@ -14,64 +14,70 @@
     :root {
       color-scheme: light;
       --page: #edf5ec;
-      --panel: #fbfdf9;
-      --panel-2: #e2eee1;
-      --panel-3: #d2e2d0;
-      --ink: #172b1e;
-      --muted: #456153;
-      --line: #a7bfad;
-      --lime: #c4dc83;
-      --lime-ink: #18311f;
-      --accent-text: #2f6540;
-      --amber: #76520a;
-      --amber-bg: #fcf1d8;
-      --red: #aa3b32;
-      --red-bg: #ffede9;
-      --blue: #176c70;
+      --panel: #fcfdf9;
+      --panel-2: #e7f0e6;
+      --panel-3: #d6e5d5;
+      --ink: #172b20;
+      --muted: #4b6557;
+      --line: #b4cab9;
+      --lime: #b9d96b;
+      --lime-ink: #162b1c;
+      --accent-text: #276342;
+      --amber: #8a5607;
+      --amber-bg: #fdf1d6;
+      --red: #b23a32;
+      --red-bg: #fdece9;
+      --blue: #167682;
+      --sky: #2573a8;
+      --coral: #c45c3c;
+      --plum: #6c4c96;
       --focus: #0e7d67;
-      --nav-bg: rgba(237, 245, 236, .97);
+      --nav-bg: rgba(244, 249, 243, .95);
       --field-bg: #fffefb;
-      --well-bg: #dce9dc;
-      --map-bg: #e7f0e5;
-      --map-grid: rgba(42, 69, 51, .1);
-      --map-route: #3b7546;
-      --map-water: #277c7f;
-      --map-danger: #a63d36;
+      --well-bg: #e1ece1;
+      --map-bg: #eaf2e9;
+      --map-grid: rgba(42, 69, 51, .09);
+      --map-route: #32744a;
+      --map-water: #198290;
+      --map-danger: #b23a32;
       --map-camp: #426b43;
-      --compass-mid: #e3ede3;
+      --compass-mid: #e6efe6;
       --ui-brightness: 1;
-      --shadow: 0 16px 44px rgba(24, 57, 34, .11);
+      --shadow: 0 10px 28px rgba(24, 57, 34, .07);
       --radius: 20px;
     }
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --page: #0c1711;
-      --panel: #14231a;
-      --panel-2: #1c3023;
-      --panel-3: #294132;
-      --ink: #f0f6ec;
-      --muted: #b5c8b7;
-      --line: #4a6651;
-      --lime: #c5e57c;
-      --lime-ink: #1a2a17;
-      --accent-text: #b7da91;
-      --amber: #f1ca79;
-      --amber-bg: #40351e;
-      --red: #ff877a;
-      --red-bg: #4b2521;
-      --blue: #8ed7cd;
-      --focus: #9ae8d6;
-      --nav-bg: rgba(12, 23, 17, .97);
-      --field-bg: #102018;
-      --well-bg: #0c1711;
-      --map-bg: #102118;
-      --map-grid: rgba(188, 209, 195, .08);
-      --map-route: #c5e57c;
-      --map-water: #48939b;
-      --map-danger: #a63d36;
-      --map-camp: #426b43;
-      --compass-mid: #223b29;
-      --shadow: 0 16px 44px rgba(0, 0, 0, .36);
+      --page: #0e1813;
+      --panel: #15231b;
+      --panel-2: #1c2f24;
+      --panel-3: #274032;
+      --ink: #ecf3ea;
+      --muted: #afc4b3;
+      --line: #3c5844;
+      --lime: #bee06e;
+      --lime-ink: #152616;
+      --accent-text: #9fd89b;
+      --amber: #f3c46b;
+      --amber-bg: #3b2f19;
+      --red: #ff8e82;
+      --red-bg: #46221e;
+      --blue: #70d1dc;
+      --sky: #84c5f4;
+      --coral: #f09575;
+      --plum: #c3a6eb;
+      --focus: #8ee4d1;
+      --nav-bg: rgba(14, 24, 19, .95);
+      --field-bg: #111f18;
+      --well-bg: #0c1611;
+      --map-bg: #112018;
+      --map-grid: rgba(188, 209, 195, .07);
+      --map-route: #bee06e;
+      --map-water: #4ab7c4;
+      --map-danger: #e2645a;
+      --map-camp: #5fa061;
+      --compass-mid: #203729;
+      --shadow: 0 12px 32px rgba(0, 0, 0, .32);
     }
 
     * { box-sizing: border-box; }
@@ -82,14 +88,15 @@
       min-width: 320px;
       min-height: 100vh;
       margin: 0;
-      padding-bottom: calc(112px + env(safe-area-inset-bottom));
+      padding-bottom: calc(148px + env(safe-area-inset-bottom));
       background:
-        radial-gradient(ellipse at 12% -8%, color-mix(in srgb, var(--accent-text) 13%, transparent), transparent 34rem),
-        radial-gradient(ellipse at 92% 24%, color-mix(in srgb, var(--blue) 8%, transparent), transparent 30rem),
+        radial-gradient(ellipse at 10% -6%, color-mix(in srgb, var(--accent-text) 12%, transparent), transparent 34rem),
+        radial-gradient(ellipse at 88% 8%, color-mix(in srgb, var(--amber) 9%, transparent), transparent 28rem),
+        radial-gradient(ellipse at 86% 68%, color-mix(in srgb, var(--blue) 9%, transparent), transparent 32rem),
         var(--page);
       color: var(--ink);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.45;
+      line-height: 1.5;
     }
     body::before { position: fixed; z-index: -1; inset: -8vh -6vw auto; height: 52vh; pointer-events: none; background: radial-gradient(ellipse 22% 32% at 8% 0%, color-mix(in srgb, var(--accent-text) 16%, transparent), transparent 75%), radial-gradient(ellipse 26% 30% at 34% -5%, color-mix(in srgb, var(--lime) 15%, transparent), transparent 75%), radial-gradient(ellipse 24% 34% at 70% -8%, color-mix(in srgb, var(--accent-text) 12%, transparent), transparent 75%), radial-gradient(ellipse 20% 30% at 96% 0%, color-mix(in srgb, var(--blue) 10%, transparent), transparent 75%); opacity: .7; transform-origin: top center; animation: forest-canopy-drift 28s ease-in-out infinite alternate; content: ""; }
     @keyframes forest-canopy-drift { to { opacity: .46; transform: translateY(12px) scale(1.015); } }
@@ -183,12 +190,30 @@
     .welcome-row p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
     .dashboard-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .summary-card {
+      position: relative;
+      overflow: hidden;
       min-height: 86px;
-      padding: 12px 13px;
+      padding: 13px 14px;
       border: 1px solid var(--line);
+      border-top: 3px solid var(--accent-text);
       border-radius: 16px;
-      background: linear-gradient(145deg, var(--panel-2), var(--panel));
+      background: linear-gradient(155deg, var(--panel-2), var(--panel));
     }
+    .dashboard-grid > .summary-card:nth-child(1) {
+      border-top-color: var(--blue);
+      background: linear-gradient(155deg, color-mix(in srgb, var(--blue) 12%, var(--panel)), var(--panel));
+    }
+    .dashboard-grid > .summary-card:nth-child(1) .label { color: var(--blue); }
+    .dashboard-grid > .summary-card:nth-child(2) {
+      border-top-color: var(--accent-text);
+      background: linear-gradient(155deg, color-mix(in srgb, var(--lime) 18%, var(--panel)), var(--panel));
+    }
+    .dashboard-grid > .summary-card:nth-child(2) .label { color: var(--accent-text); }
+    .dashboard-grid > .summary-card:nth-child(3) {
+      border-top-color: var(--amber);
+      background: linear-gradient(155deg, color-mix(in srgb, var(--amber) 12%, var(--panel)), var(--panel));
+    }
+    .dashboard-grid > .summary-card:nth-child(3) .label { color: var(--amber); }
     .summary-card .label { color: var(--muted); font-size: 10px; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
     .summary-card strong { display: block; overflow: hidden; margin-top: 5px; font-size: clamp(17px, 4vw, 23px); letter-spacing: -.03em; text-overflow: ellipsis; white-space: nowrap; }
     .summary-card strong span { font-size: .65em; letter-spacing: 0; }
@@ -228,21 +253,85 @@
     }
     .tab-button .tab-icon { display: grid; width: 22px; height: 22px; place-items: center; line-height: 1; }
     .tab-button .icon { width: 20px; height: 20px; }
-    .tab-button[aria-current="page"] { border-color: color-mix(in srgb, var(--lime) 62%, var(--line)); background: color-mix(in srgb, var(--lime) 22%, var(--panel)); color: var(--ink); }
+    .tab-button[aria-current="page"] { border-color: color-mix(in srgb, var(--lime) 62%, var(--line)); background: color-mix(in srgb, var(--lime) 24%, var(--panel)); color: var(--ink); }
+    .tab-button[data-tab="water"][aria-current="page"] { border-color: color-mix(in srgb, var(--blue) 48%, var(--line)); background: color-mix(in srgb, var(--blue) 14%, var(--panel)); color: var(--blue); }
+    .tab-button[data-tab="compass"][aria-current="page"] { border-color: color-mix(in srgb, var(--amber) 48%, var(--line)); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); color: var(--amber); }
+    .tab-button[data-tab="track"][aria-current="page"] { border-color: color-mix(in srgb, var(--coral) 45%, var(--line)); background: color-mix(in srgb, var(--coral) 12%, var(--panel)); color: var(--coral); }
     .tab-button:hover, .more-tile:hover { border-color: color-mix(in srgb, var(--accent-text) 55%, var(--line)); background: color-mix(in srgb, var(--lime) 13%, var(--panel)); }
     .tab-button, .more-tile { transition: transform .16s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease; }
-    .more-tile:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(21, 47, 29, .14); }
+    .more-tile:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(21, 47, 29, .1); }
     .more-tile:active { transform: translateY(0) scale(.99); }
-    .tab-content { min-height: 50vh; }
+    .tab-content { min-height: 50vh; padding-bottom: 24px; }
     body.subpage-open .dashboard { display: none; }
     .more-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .more-tile { display: grid; min-height: 108px; align-content: center; justify-items: start; gap: 7px; padding: 15px; border: 1px solid var(--line); border-radius: 17px; background: var(--panel); color: var(--ink); text-align: left; box-shadow: var(--shadow); }
-    .more-tile .tile-icon { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid color-mix(in srgb, var(--accent-text) 22%, var(--line)); border-radius: 13px; background: color-mix(in srgb, var(--lime) 16%, var(--panel)); color: var(--accent-text); }
+    .more-tile {
+      position: relative;
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto;
+      grid-template-rows: auto auto;
+      column-gap: 13px;
+      row-gap: 2px;
+      align-items: center;
+      justify-content: stretch;
+      justify-items: start;
+      min-height: 76px;
+      padding: 13px 16px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent-text);
+      border-radius: 16px;
+      background: var(--panel);
+      color: var(--ink);
+      text-align: left;
+      box-shadow: var(--shadow);
+    }
+    .more-tile::after {
+      grid-column: 3;
+      grid-row: 1 / 3;
+      align-self: center;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 700;
+      content: "→";
+      transition: transform .18s ease, color .18s ease;
+    }
+    .more-tile:hover::after { transform: translateX(3px); color: var(--accent-text); }
+    .more-tile .tile-icon {
+      grid-column: 1;
+      grid-row: 1 / 3;
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 1px solid color-mix(in srgb, var(--accent-text) 22%, var(--line));
+      border-radius: 13px;
+      background: color-mix(in srgb, var(--lime) 18%, var(--panel));
+      color: var(--accent-text);
+    }
+    .more-tile[data-tab="activity"] { border-left-color: var(--coral); }
+    .more-tile[data-tab="activity"] .tile-icon { border-color: color-mix(in srgb, var(--coral) 35%, var(--line)); background: color-mix(in srgb, var(--coral) 14%, var(--panel)); color: var(--coral); }
+    .more-tile[data-tab="weather"] { border-left-color: var(--sky); }
+    .more-tile[data-tab="weather"] .tile-icon { border-color: color-mix(in srgb, var(--sky) 35%, var(--line)); background: color-mix(in srgb, var(--sky) 14%, var(--panel)); color: var(--sky); }
+    .more-tile[data-tab="preparation"] { border-left-color: var(--blue); }
+    .more-tile[data-tab="preparation"] .tile-icon { border-color: color-mix(in srgb, var(--blue) 35%, var(--line)); background: color-mix(in srgb, var(--blue) 14%, var(--panel)); color: var(--blue); }
+    .more-tile[data-tab="casino"] {
+      grid-column: 1 / -1;
+      border-color: color-mix(in srgb, var(--gold) 65%, var(--line));
+      border-left: 4px solid var(--gold);
+      background: linear-gradient(120deg, color-mix(in srgb, var(--gold) 14%, var(--panel)), var(--panel) 62%, color-mix(in srgb, var(--felt) 10%, var(--panel)));
+    }
+    .more-tile[data-tab="casino"] .tile-icon { border-color: color-mix(in srgb, var(--gold) 65%, var(--line)); background: color-mix(in srgb, var(--gold) 22%, var(--panel)); color: var(--amber); }
+    .more-tile[data-tab="history"] { border-left-color: var(--amber); }
+    .more-tile[data-tab="history"] .tile-icon { border-color: color-mix(in srgb, var(--amber) 40%, var(--line)); background: color-mix(in srgb, var(--amber) 14%, var(--panel)); color: var(--amber); }
+    .more-tile[data-tab="forum"] { border-left-color: var(--plum); }
+    .more-tile[data-tab="forum"] .tile-icon { border-color: color-mix(in srgb, var(--plum) 35%, var(--line)); background: color-mix(in srgb, var(--plum) 14%, var(--panel)); color: var(--plum); }
     .more-tile .icon { width: 22px; height: 22px; }
-    .more-tile strong { font-size: 15px; }
-    .more-tile span:last-child { color: var(--muted); font-size: 11px; font-weight: 600; }
+    .more-tile strong { grid-column: 2; align-self: end; font-size: 15px; line-height: 1.2; }
+    .more-tile span:last-child { grid-column: 2; align-self: start; color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.3; }
+    .mcp-card { margin-top: 14px; border-top: 3px solid var(--blue); }
+    .mcp-endpoint-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--muted); }
+    .mcp-endpoint-row code { padding: 3px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); color: var(--ink); font-size: 11px; }
     .prep-meter { height: 12px; margin: 12px 0 8px; overflow: hidden; border: 1px solid var(--line); border-radius: 99px; background: var(--panel-2); }
-    .prep-meter > span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent-text), var(--lime)); transition: width .25s ease; }
+    .prep-meter > span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--blue), var(--lime)); transition: width .25s ease; }
     .prep-list { display: grid; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
     .prep-item { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--panel-2); }
     .prep-item input { width: 22px; min-width: 22px; min-height: 22px; height: 22px; margin: 0; accent-color: var(--accent-text); }
@@ -267,14 +356,14 @@
     .page-head { margin: 0 0 14px; }
     .page-head .eyebrow { margin: 0 0 4px; color: var(--accent-text); font-size: 10px; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; }
     .page-head h2 { margin: 0; font-size: clamp(24px, 5vw, 32px); letter-spacing: -.04em; }
-    .page-head p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .page-head p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
     .card {
       min-width: 0;
-      padding: 17px;
+      padding: 18px;
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      background: linear-gradient(160deg, var(--panel), var(--panel));
-      box-shadow: 0 7px 24px rgba(0,0,0,.13);
+      background: linear-gradient(165deg, var(--panel), color-mix(in srgb, var(--panel-2) 22%, var(--panel)));
+      box-shadow: var(--shadow);
     }
     .card + .card { margin-top: 12px; }
     .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
@@ -356,12 +445,12 @@
     .dashboard-hint { color: var(--muted); font-size: 12px; }
 
     .water-top { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .water-stat { padding: 14px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel-2); }
-    .water-stat span { display: block; color: var(--muted); font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .water-stat { padding: 14px; border: 1px solid color-mix(in srgb, var(--blue) 28%, var(--line)); border-radius: 15px; background: color-mix(in srgb, var(--blue) 8%, var(--panel)); }
+    .water-stat span { display: block; color: var(--blue); font-size: 11px; font-weight: 800; text-transform: uppercase; }
     .water-stat strong { display: block; margin-top: 4px; font-size: 29px; letter-spacing: -.05em; }
     .water-progress { height: 16px; overflow: hidden; margin: 14px 0 6px; border: 1px solid var(--line); border-radius: 999px; background: var(--well-bg); }
-    .water-progress > span { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--lime); transition: width .3s ease, background .3s ease; }
-    .water-progress.low > span { background: var(--red); }
+    .water-progress > span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--blue), #43b5c4); transition: width .3s ease, background .3s ease; }
+    .water-progress.low > span { background: linear-gradient(90deg, var(--red), var(--coral)); }
     .water-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 12px; }
     .water-shortcuts button { min-height: 64px; padding: 10px; }
     .water-shortcuts button span { display: block; font-size: 11px; font-weight: 700; opacity: .82; }
@@ -370,7 +459,7 @@
     .history-list li:last-child { border: 0; }
     .history-list strong { font-variant-numeric: tabular-nums; }
     .chip-row { display: flex; flex-wrap: wrap; gap: 7px; }
-    .chip { padding: 6px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; font-weight: 800; }
+    .chip { padding: 6px 10px; border: 1px solid color-mix(in srgb, var(--blue) 28%, var(--line)); border-radius: 999px; background: color-mix(in srgb, var(--blue) 7%, var(--panel)); color: var(--blue); font-size: 11px; font-weight: 800; }
 
     .track-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
     .track-stat { padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--panel-2); }
@@ -384,7 +473,7 @@
     .saved-route-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-top: 10px; }
 
     .activity-big { display: flex; align-items: baseline; gap: 9px; margin: 5px 0 14px; }
-    .activity-big strong { font-size: clamp(54px, 13vw, 86px); letter-spacing: -.08em; line-height: .9; }
+    .activity-big strong { color: var(--coral); font-size: clamp(54px, 13vw, 86px); letter-spacing: -.08em; line-height: .9; }
     .activity-big span { color: var(--muted); font-weight: 800; }
     .activity-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .disclosure .metrics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-block: 14px; }
@@ -394,11 +483,11 @@
     .week-bars { display: grid; grid-template-columns: repeat(7, 1fr); align-items: end; gap: 7px; height: 110px; padding: 12px 0 0; }
     .week-day { display: grid; height: 100%; grid-template-rows: 1fr auto; align-items: end; gap: 5px; text-align: center; }
     .week-day .bar-track { display: flex; height: 100%; align-items: end; overflow: hidden; border-radius: 8px 8px 3px 3px; background: var(--well-bg); }
-    .week-day .bar { width: 100%; min-height: 3px; border-radius: 8px 8px 2px 2px; background: var(--lime); }
+    .week-day .bar { width: 100%; min-height: 3px; border-radius: 8px 8px 2px 2px; background: linear-gradient(180deg, var(--coral), var(--amber)); }
     .week-day small { color: var(--muted); font-size: 9px; }
 
     .weather-current { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 15px; }
-    .weather-icon { display: grid; width: 74px; height: 74px; place-items: center; border: 1px solid var(--line); border-radius: 22px; background: var(--panel-2); color: var(--accent-text); }
+    .weather-icon { display: grid; width: 74px; height: 74px; place-items: center; border: 1px solid color-mix(in srgb, var(--sky) 35%, var(--line)); border-radius: 22px; background: linear-gradient(145deg, color-mix(in srgb, var(--sky) 16%, var(--panel)), color-mix(in srgb, var(--amber) 12%, var(--panel))); color: var(--sky); }
     .weather-icon .icon { width: 38px; height: 38px; stroke-width: 1.7; }
     .weather-temp { margin: 0; font-size: 48px; font-weight: 950; letter-spacing: -.08em; line-height: 1; }
     .weather-description { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
@@ -407,16 +496,16 @@
     .forecast-day { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 13px; background: var(--panel-2); }
     .forecast-day strong { display: block; font-size: 13px; }
     .forecast-day small { color: var(--muted); }
-    .forecast-day .forecast-value { font-size: 15px; font-weight: 850; text-align: right; }
+    .forecast-day .forecast-value { font-size: 15px; font-weight: 850; text-align: right; color: var(--sky); }
     .alert-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
     .alert-list li { padding: 11px 12px; border-left: 4px solid var(--amber); border-radius: 0 12px 12px 0; background: var(--amber-bg); color: var(--ink); font-size: 13px; font-weight: 750; }
-    .alert-list li.safe { border-color: var(--lime); background: rgba(213,243,106,.1); color: var(--ink); }
+    .alert-list li.safe { border-color: var(--accent-text); background: color-mix(in srgb, var(--lime) 14%, var(--panel)); color: var(--ink); }
 
     .chat-fab {
       position: fixed;
       z-index: 30;
-      left: max(13px, env(safe-area-inset-left));
-      bottom: calc(80px + env(safe-area-inset-bottom));
+      right: max(16px, env(safe-area-inset-right));
+      bottom: calc(84px + env(safe-area-inset-bottom));
       display: grid;
       width: 64px;
       height: 64px;
@@ -505,7 +594,7 @@
       font-weight: 750;
     }
     @media (min-width: 600px) {
-      body { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+      body { padding-bottom: calc(120px + env(safe-area-inset-bottom)); }
       .dashboard-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
       .tabbar { border: 1px solid var(--line); border-radius: 18px; }
       .tab-button { min-height: 58px; flex-direction: row; gap: 8px; font-size: 13px; }
@@ -623,16 +712,21 @@
     .checkin-prompt[hidden] { display: none; }
     .small { white-space: nowrap; }
     .cockpit-score-card { display: flex; align-items: center; gap: 22px; border-color: color-mix(in srgb, var(--lime) 55%, var(--line)); }
-    .cockpit-score-dial { display: grid; width: 132px; height: 132px; flex: 0 0 auto; place-content: center; border: 9px solid var(--lime); border-radius: 50%; background: var(--panel-2); text-align: center; }
+    .cockpit-score-dial { display: grid; width: 132px; height: 132px; flex: 0 0 auto; place-content: center; border: 9px solid var(--lime); border-radius: 50%; background: radial-gradient(circle, var(--panel) 52%, var(--panel-2)); text-align: center; box-shadow: inset 0 2px 10px rgba(0, 0, 0, .06); }
     .cockpit-score-dial strong { font-size: 43px; letter-spacing: -.07em; line-height: 1; }
     .cockpit-score-dial span { color: var(--muted); font-size: 11px; font-weight: 800; }
     .cockpit-score-detail h3 { margin: 9px 0 4px; font-size: 23px; }
     .cockpit-score-detail p { margin: 5px 0; color: var(--muted); }
-    .mode-badge { display: inline-flex; min-height: 32px; align-items: center; padding: 5px 10px; border-radius: 99px; background: var(--panel-3); color: var(--ink); font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+    .mode-badge { display: inline-flex; min-height: 32px; align-items: center; padding: 5px 11px; border: 1px solid color-mix(in srgb, var(--accent-text) 28%, var(--line)); border-radius: 99px; background: color-mix(in srgb, var(--lime) 24%, var(--panel)); color: var(--accent-text); font-size: 11px; font-weight: 950; letter-spacing: .08em; }
     .environment-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 10px 0; }
     .environment-stat { min-width: 0; padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--panel-2); }
+    .environment-grid .environment-stat:nth-child(1) { border-color: color-mix(in srgb, var(--amber) 35%, var(--line)); background: color-mix(in srgb, var(--amber) 9%, var(--panel)); }
+    .environment-grid .environment-stat:nth-child(1) span { color: var(--amber); }
+    .environment-grid .environment-stat:nth-child(2) { border-color: color-mix(in srgb, var(--blue) 35%, var(--line)); background: color-mix(in srgb, var(--blue) 9%, var(--panel)); }
+    .environment-grid .environment-stat:nth-child(2) span { color: var(--blue); }
     .environment-stat span { display: block; color: var(--muted); font-size: 10px; font-weight: 850; }
     .environment-stat strong { display: block; margin-top: 4px; font-size: 18px; overflow-wrap: anywhere; }
+    .recommendation-card { border-left: 4px solid var(--accent-text); }
     .recommendation-card > p { margin: 5px 0; }
     .recommendation-card > p:first-of-type { font-size: 20px; font-weight: 900; }
     .sim-badge { padding: 5px 9px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); font-size: 10px; font-weight: 850; }
@@ -642,13 +736,13 @@
     .return-point strong { display: block; margin-top: 4px; font-size: 14px; overflow-wrap: anywhere; }
     .route-link { display: flex; min-height: 58px; align-items: center; justify-content: center; margin-top: 10px; padding: 10px; border: 2px solid var(--blue); border-radius: 13px; color: var(--blue); font-weight: 850; text-align: center; }
     .robot-progress-track { height: 12px; overflow: hidden; margin-top: 13px; border: 1px solid var(--line); border-radius: 99px; background: var(--well-bg); }
-    .robot-progress-track > span { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--lime); transition: width .3s ease; }
+    .robot-progress-track > span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--blue), var(--lime)); transition: width .3s ease; }
     .demo-scenarios { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
     .demo-scenarios button { min-height: 58px; padding: 9px 11px; font-size: 13px; }
     .demo-force-mode { align-items: end; margin-top: 10px; }
     .demo-force-mode > p { margin: 0 0 10px; }
     .camp-console { display: grid; gap: 20px; }
-    .camp-overview { display: grid; grid-template-columns: 1fr minmax(235px, .75fr); gap: 18px; align-items: stretch; padding: clamp(17px, 3vw, 26px); border: 1px solid color-mix(in srgb, var(--accent-text) 20%, var(--line)); border-radius: 22px; background: linear-gradient(125deg, color-mix(in srgb, var(--lime) 16%, var(--panel-2)), var(--panel-2) 58%, color-mix(in srgb, var(--blue) 8%, var(--panel))); }
+    .camp-overview { display: grid; grid-template-columns: 1fr minmax(235px, .75fr); gap: 18px; align-items: stretch; padding: clamp(17px, 3vw, 26px); border: 1px solid color-mix(in srgb, var(--accent-text) 20%, var(--line)); border-radius: 22px; background: linear-gradient(125deg, color-mix(in srgb, var(--lime) 16%, var(--panel-2)), var(--panel-2) 55%, color-mix(in srgb, var(--sky) 11%, var(--panel))); }
     .camp-overview-copy { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; }
     .camp-kicker { margin: 0 0 8px; color: var(--accent-text); font-size: 10px; font-weight: 950; letter-spacing: .15em; }
     .camp-overview-copy h3 { margin: 0; font-size: clamp(22px, 4vw, 30px); letter-spacing: -.045em; }
@@ -659,7 +753,7 @@
     .camp-energy-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .camp-energy-heading span { display: block; color: var(--muted); font-size: 11px; font-weight: 800; }
     .camp-energy-heading strong { display: block; margin-top: 2px; font-size: 30px; line-height: 1.1; letter-spacing: -.05em; }
-    .camp-energy-icon { display: grid; width: 44px; height: 44px; flex: 0 0 auto; place-items: center; border-radius: 14px; background: color-mix(in srgb, var(--lime) 35%, var(--panel)); color: var(--accent-text); }
+    .camp-energy-icon { display: grid; width: 44px; height: 44px; flex: 0 0 auto; place-items: center; border-radius: 14px; background: color-mix(in srgb, var(--amber) 22%, var(--panel)); color: var(--amber); }
     .camp-energy-icon .icon { width: 23px; height: 23px; }
     .camp-energy-panel .water-progress { height: 11px; margin: 0; }
     .camp-energy-panel > p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.4; }
@@ -674,6 +768,16 @@
     button.camp-equipment[aria-pressed="true"] { border-color: var(--accent-text); background: color-mix(in srgb, var(--lime) 13%, var(--panel)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-text) 14%, transparent), 0 9px 22px rgba(16, 35, 20, .08); }
     .camp-equipment-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
     .camp-equipment-icon { display: grid; width: 46px; height: 46px; flex: 0 0 auto; place-items: center; border-radius: 15px; background: var(--panel-2); color: var(--accent-text); transition: transform .22s ease, background .22s ease; }
+    .camp-equipment-grid > .camp-equipment:nth-child(2) .camp-equipment-icon { background: color-mix(in srgb, var(--amber) 16%, var(--panel)); color: var(--amber); }
+    .camp-equipment-grid > .camp-equipment:nth-child(3) .camp-equipment-icon { background: color-mix(in srgb, var(--sky) 16%, var(--panel)); color: var(--sky); }
+    .camp-equipment-grid > .camp-equipment:nth-child(4) .camp-equipment-icon { background: color-mix(in srgb, var(--blue) 16%, var(--panel)); color: var(--blue); }
+    .camp-equipment-grid > .camp-equipment:nth-child(5) .camp-equipment-icon { background: color-mix(in srgb, var(--plum) 16%, var(--panel)); color: var(--plum); }
+    .camp-equipment-grid > .camp-equipment:nth-child(6) .camp-equipment-icon { background: color-mix(in srgb, var(--coral) 16%, var(--panel)); color: var(--coral); }
+    #page-water .eyebrow, #page-preparation .eyebrow { color: var(--blue); }
+    #page-weather .eyebrow { color: var(--sky); }
+    #page-activity .eyebrow, #page-track .eyebrow { color: var(--coral); }
+    #page-casino .eyebrow, #page-history .eyebrow { color: var(--amber); }
+    #page-forum .eyebrow { color: var(--plum); }
     .camp-equipment:hover .camp-equipment-icon { transform: translateY(-2px) rotate(-3deg); }
     .camp-equipment[aria-pressed="true"] .camp-equipment-icon { background: color-mix(in srgb, var(--lime) 38%, var(--panel)); }
     .camp-equipment-icon .icon { width: 27px; height: 27px; }
@@ -738,6 +842,7 @@
       .demo-force-mode > p { margin-bottom: 0; }
       .camp-overview { grid-template-columns: 1fr; }
       .camp-equipment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .more-grid { grid-template-columns: 1fr; }
       body.chat-page-open { height: 100dvh; min-height: 0; overflow: hidden; padding: 0; }
       body.chat-page-open .app-header, body.chat-page-open .tabbar { display: none; }
       body.chat-page-open .tab-content { display: flex; width: 100%; height: 100dvh; min-height: 0; margin: 0; padding: max(8px, env(safe-area-inset-top)) 8px max(8px, env(safe-area-inset-bottom)); }
@@ -1079,7 +1184,7 @@
   <header class="app-header">
     <div class="brand">
       <div class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-brand"></use></svg></div>
-      <div><p>Namib · compagnon de terrain</p><h1>Rester orienté. Rester en sécurité.</h1></div>
+      <div><p>Namib · compagnon de terrain</p><h1>Cap &amp; sécurité hors ligne.</h1></div>
     </div>
     <div class="header-actions">
       <span class="connection" id="connectionStatus">Connexion disponible</span>
@@ -1089,9 +1194,9 @@
 
   <section class="dashboard" aria-labelledby="dashboardTitle">
       <div class="welcome-row">
-      <div><h2 id="dashboardTitle">État terrain</h2><p id="positionSummary">Position non relevée · données enregistrées sur cet appareil</p></div>
+      <div><h2 id="dashboardTitle">État terrain</h2><p id="positionSummary">Position non relevée · stockage local</p></div>
     </div>
-    <div class="checkin-prompt" id="vigilancePrompt" role="status" hidden><span id="vigilancePromptText">Vérification de présence · confirme quand tu es prêt</span><button type="button" class="secondary small" id="vigilanceAck">Je suis là</button></div>
+    <div class="checkin-prompt" id="vigilancePrompt" role="status" hidden><span id="vigilancePromptText">Présence : confirme quand tu es prêt</span><button type="button" class="secondary small" id="vigilanceAck">Je suis là</button></div>
     <div class="dashboard-grid">
       <article class="summary-card"><div class="label">Eau restante</div><strong id="dashWater">— <span>L</span></strong></article>
       <article class="summary-card"><div class="label">Vigilance</div><strong id="dashVigilance">100 <span>/100</span></strong></article>
@@ -1110,22 +1215,22 @@
 
   <main class="tab-content">
     <section class="page" id="page-more" data-page="more" aria-labelledby="moreTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Autres outils</p><h2 id="moreTitle">Plus</h2><p>Ouvre les outils secondaires sans encombrer la navigation principale.</p></div>
+      <div class="page-head"><p class="eyebrow">Modules</p><h2 id="moreTitle">Plus d’outils</h2></div>
       <div class="more-grid" aria-label="Autres sections de l’application">
-        <button type="button" class="more-tile" data-tab="activity"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-activity"></use></svg></span><strong>Activité</strong><span>Pas, effort et profil</span></button>
-        <button type="button" class="more-tile" data-tab="weather"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-weather"></use></svg></span><strong>Météo</strong><span>Conditions et prévisions</span></button>
-        <button type="button" class="more-tile" data-tab="camp"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-camp"></use></svg></span><strong>Camp</strong><span>Équipements et QrX16</span></button>
-        <button type="button" class="more-tile" data-tab="preparation"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-route"></use></svg></span><strong>Préparer la mission</strong><span>Checklist adaptative avant le départ</span></button>
-        <button type="button" class="more-tile" data-tab="casino"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-casino"></use></svg></span><strong>Salon du Mirage · IA</strong><span>Critère de Kelly, Ruine &amp; Arcanes</span></button>
-        <button type="button" class="more-tile" data-tab="history"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-history"></use></svg></span><strong>Historique</strong><span>Décisions et export JSON</span></button>
-        <button type="button" class="more-tile" data-tab="forum"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-community"></use></svg></span><strong>Survival Community</strong><span>Échanges enregistrés sur cet appareil</span></button>
+        <button type="button" class="more-tile" data-tab="casino"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-casino"></use></svg></span><strong>Salon du Mirage · IA</strong><span>Critère de Kelly, Roue de l’Aléa &amp; Arcanes</span></button>
+        <button type="button" class="more-tile" data-tab="activity"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-activity"></use></svg></span><strong>Activité</strong><span>Pas &amp; effort</span></button>
+        <button type="button" class="more-tile" data-tab="weather"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-weather"></use></svg></span><strong>Météo</strong><span>Prévisions 5 jours</span></button>
+        <button type="button" class="more-tile" data-tab="camp"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-camp"></use></svg></span><strong>Camp</strong><span>Équipements &amp; QrX16</span></button>
+        <button type="button" class="more-tile" data-tab="preparation"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-route"></use></svg></span><strong>Préparer la mission</strong><span>Checklist départ</span></button>
+        <button type="button" class="more-tile" data-tab="history"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-history"></use></svg></span><strong>Historique</strong><span>Boîte noire JSON</span></button>
+        <button type="button" class="more-tile" data-tab="forum"><span class="tile-icon" aria-hidden="true"><svg class="icon"><use href="#i-community"></use></svg></span><strong>Survival Community</strong><span>Notes locales</span></button>
       </div>
-      <article class="card" aria-labelledby="mcpBridgeTitle">
+      <article class="card mcp-card" aria-labelledby="mcpBridgeTitle">
         <div class="section-heading"><h3 id="mcpBridgeTitle">Connecter une IA · MCP</h3><span class="mode-badge" id="mcpBridgeBadge">Partage désactivé</span></div>
-        <p>Autorise un client MCP local à lire un résumé du cockpit et du parcours de cet onglet. Les coordonnées GPS, messages, contacts et publications ne sont jamais partagés.</p>
-        <p class="note">Les mesures de vigilance, l’eau et les équipements peuvent être simulés. Une demande de scénario attend toujours ta confirmation ici.</p>
-        <div class="button-row"><button type="button" class="secondary" id="mcpShareToggle" aria-pressed="false">Autoriser le partage MCP pour cet onglet</button></div>
-        <p class="status-message" id="mcpBridgeStatus" role="status" aria-live="polite">Rien n’est partagé. L’autorisation ne sera pas conservée après la fermeture de cet onglet.</p>
+        <p class="muted" style="margin:0">Lecture seule sur cet onglet. GPS, contacts et messages restent privés.</p>
+        <div class="mcp-endpoint-row"><span>HTTP <code id="mcpEndpointUrl">http://127.0.0.1:4173/mcp</code></span><span>stdio <code>npm run mcp</code></span></div>
+        <div class="button-row"><button type="button" class="secondary" id="mcpShareToggle" aria-pressed="false">Autoriser le partage MCP pour cet onglet</button><button type="button" class="ghost" id="copyMcpUrl">Copier l’URL MCP HTTP</button></div>
+        <p class="status-message" id="mcpBridgeStatus" role="status" aria-live="polite">Partage désactivé · valable pour cet onglet uniquement.</p>
         <div class="status-message attention" id="mcpApprovalCard" role="alert" hidden>
           <strong>Confirmation requise</strong>
           <p id="mcpApprovalText">Une IA propose de modifier un scénario de démonstration.</p>
@@ -1134,28 +1239,28 @@
       </article>
     </section>
     <section class="page" id="page-preparation" data-page="preparation" aria-labelledby="preparationTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Rituel du départ · expédition Namib</p><h2 id="preparationTitle">Préparer la mission</h2><p>La checklist croise tes vérifications avec l’eau, l’énergie et les équipements simulés du camp.</p></div>
+      <div class="page-head"><p class="eyebrow">Départ Namib</p><h2 id="preparationTitle">Préparer la mission</h2><p>Croise tes vérifications avec l’eau, l’énergie et le camp.</p></div>
       <article class="card">
         <div class="section-heading"><h3>Contrôle avant départ</h3><small id="prepScore">0 / 11 prêts</small></div>
-        <div class="field"><label for="prepDays">Durée prévue de l’expédition · jours</label><input id="prepDays" type="number" min="1" max="30" step="1" inputmode="numeric"></div>
+        <div class="field"><label for="prepDays">Durée prévue (jours)</label><input id="prepDays" type="number" min="1" max="30" step="1" inputmode="numeric"></div>
         <div class="prep-meter" role="meter" aria-label="État de préparation" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="prepMeter"><span id="prepProgress"></span></div>
-        <p class="status-message" id="prepSummary" role="status" aria-live="polite">Les points à vérifier s’afficheront ici.</p>
+        <p class="status-message" id="prepSummary" role="status" aria-live="polite">Contrôle prêt.</p>
         <ul class="prep-list" id="preparationChecklist" aria-label="Liste de préparation"></ul>
-        <div class="button-row"><button type="button" id="runPrepAudit">Consigner le contrôle</button><button type="button" class="secondary" data-tab="casino">Tester ces cotes à la Roulette IA</button></div>
-        <p class="status-message" id="prepCasinoBonus" hidden>Quinte Flush Royale (11/11) : +50 jetons de préparation crédités.</p>
-        <p class="note">Les capteurs, la réserve du camp et le robot sont simulés. Vérifie physiquement ton matériel avant une vraie sortie.</p>
+        <div class="button-row"><button type="button" id="runPrepAudit">Consigner le contrôle</button><button type="button" class="secondary" data-tab="casino">Tester à la Roulette IA</button></div>
+        <p class="status-message" id="prepCasinoBonus" hidden>Quinte Flush Royale (11/11) : +50 jetons crédités.</p>
+        <p class="note">Capteurs simulés · vérifie physiquement ton matériel avant de partir.</p>
       </article>
     </section>
     <section class="page" id="page-cockpit" data-page="cockpit" aria-labelledby="cockpitTitle">
-      <div class="page-head"><p class="eyebrow">Supervision adaptative · valeurs estimées</p><h2 id="cockpitTitle">Cockpit</h2><p>Le score se recalcule toutes les 2 s. Fréquence cardiaque et hydratation sont simulées.</p></div>
+      <div class="page-head"><p class="eyebrow">Supervision locale · recalcul 2 s</p><h2 id="cockpitTitle">Cockpit</h2></div>
       <article class="card cockpit-score-card">
         <div class="cockpit-score-dial" id="vigilanceDial" role="img" aria-label="Score de vigilance sur 100"><strong id="cockpitScore">100</strong><span>sur 100</span></div>
         <div class="cockpit-score-detail"><span class="mode-badge" id="cockpitModeBadge">EXPERT</span><h3 id="cockpitStateTitle">Vigilance stable</h3><p id="cockpitReason">Analyse passive en cours.</p><p class="trend-line" id="cockpitTrend">Tendance en calcul.</p></div>
       </article>
       <article class="card">
-        <h3 class="section-heading"><span>Environnement et ressources</span><small id="envDataSource">Simulation locale</small></h3>
+        <h3 class="section-heading"><span>Environnement &amp; ressources</span><small id="envDataSource">Simulation locale</small></h3>
         <div class="environment-grid" aria-label="Indicateurs de terrain">
-          <div class="environment-stat"><span>Température ambiante</span><strong id="envTemperature">—</strong></div>
+          <div class="environment-stat"><span>Température</span><strong id="envTemperature">—</strong></div>
           <div class="environment-stat"><span>Eau embarquée</span><strong id="envWater">—</strong></div>
           <div class="environment-stat"><span>Énergie camp</span><strong id="envEnergy">—</strong></div>
         </div>
@@ -1164,11 +1269,11 @@
           <div class="environment-stat"><span>Vent</span><strong id="envWind">—</strong></div>
           <div class="environment-stat"><span>Conditions</span><strong id="envCondition">—</strong></div>
         </div></details>
-        <ul class="alert-list" id="environmentAlerts"><li class="safe">Conditions simulées nominales.</li></ul>
+        <ul class="alert-list" id="environmentAlerts"><li class="safe">Conditions nominales.</li></ul>
       </article>
       <details class="card disclosure">
-        <summary>Facteurs pris en compte dans le score</summary>
-        <h3 class="section-heading"><span>Estimation passive</span><small id="vigilanceFactors">Actualisée toutes les 2 s</small></h3>
+        <summary>Facteurs du score</summary>
+        <h3 class="section-heading"><span>Estimation passive</span><small id="vigilanceFactors">Toutes les 2 s</small></h3>
         <div class="metrics-grid">
           <div class="activity-stat"><span>Hydratation estimée</span><strong id="vHydration">—</strong></div>
           <div class="activity-stat"><span>Fréquence cardiaque simulée</span><strong id="vHeart">—</strong></div>
@@ -1177,14 +1282,14 @@
         </div>
       </details>
       <article class="card recommendation-card">
-        <h3 class="section-heading"><span>Conseil prioritaire</span><small>adapté à la situation estimée</small></h3>
+        <h3 class="section-heading"><span>Conseil prioritaire</span><small>en direct</small></h3>
         <p id="vigilanceAdvice">Conseil en préparation.</p>
         <p class="note" id="vigilanceAdviceReason">Raison en préparation.</p>
         <div class="button-row"><button type="button" id="vigilanceActionButton">Appliquer le conseil</button><button type="button" class="danger" id="vigilanceSosButton">SOS manuel</button></div>
       </article>
       <article class="card cockpit-casino-card" aria-labelledby="cockpitCasinoTitle">
-        <div class="section-heading"><h3 id="cockpitCasinoTitle">Cote de sortie &amp; Critère de Kelly</h3><small id="cockpitOddsBadge">Calcul bayésien local</small></div>
-        <p id="cockpitCasinoSummary">Probabilité estimée d’une progression sans incident selon l’eau, la chaleur, le camp et la vigilance.</p>
+        <div class="section-heading"><h3 id="cockpitCasinoTitle">Cote de sortie &amp; Kelly</h3><small id="cockpitOddsBadge">Bayésien local</small></div>
+        <p id="cockpitCasinoSummary">Probabilité estimée de sortie sans incident (eau, chaleur, camp, vigilance).</p>
         <div class="odds-bar-wrap">
           <div class="odds-stacked" role="img" aria-label="Répartition des probabilités de sortie">
             <span class="odds-seg-safe" id="cockpitOddsSafeBar" style="width:75%"></span>
@@ -1204,7 +1309,7 @@
       </article>
       <details class="card disclosure">
         <summary>Démo · scénarios et modes</summary>
-        <p class="note">Données simulées uniquement. Les valeurs réelles enregistrées restent inchangées.</p>
+        <p class="note">Simulation uniquement · tes données restent intactes.</p>
         <div class="demo-scenarios">
           <button type="button" class="secondary" data-scenario="fatigue">Fatigue extrême</button>
           <button type="button" class="secondary" data-scenario="dehydration">Déshydratation</button>
@@ -1213,13 +1318,13 @@
           <button type="button" class="secondary" id="demoSos">Tester le SOS</button>
           <button type="button" class="secondary" id="demoEquipment">Faire varier les équipements</button>
         </div>
-        <div class="field-grid demo-force-mode"><div class="field"><label for="modeOverride">Mode du cockpit</label><select id="modeOverride"><option value="auto">Automatique</option><option value="expert">Forcer EXPERT</option><option value="essential">Forcer ESSENTIEL</option><option value="survival">Forcer SURVIE</option></select></div><p class="note">Les capteurs cardiaque et d’hydratation ne sont pas connectés dans ce prototype.</p></div>
-        <p class="status-message" id="scenarioStatus">Scénario normal · les conditions météo affichées proviennent du cache ou d’une simulation.</p>
+        <div class="field-grid demo-force-mode"><div class="field"><label for="modeOverride">Mode du cockpit</label><select id="modeOverride"><option value="auto">Automatique</option><option value="expert">Forcer EXPERT</option><option value="essential">Forcer ESSENTIEL</option><option value="survival">Forcer SURVIE</option></select></div><p class="note">Biométrie simulée sur ce prototype.</p></div>
+        <p class="status-message" id="scenarioStatus">Scénario normal actif.</p>
       </details>
     </section>
 
     <section class="page" id="page-compass" data-page="compass" aria-labelledby="compassTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Orientation</p><h2 id="compassTitle">Boussole et retour au camp</h2><p>Le cap est lu depuis les capteurs du téléphone. Enregistre le camp pour obtenir un relèvement de retour.</p></div>
+      <div class="page-head"><p class="eyebrow">Orientation</p><h2 id="compassTitle">Boussole &amp; retour</h2><p>Cap par capteur · flèche retour vers le camp enregistré.</p></div>
       <div class="compass-layout">
         <article class="card compass-card">
           <div class="compass-dial" role="img" aria-label="Boussole, nord en haut. Les aiguilles montrent le cap et la direction du camp.">
@@ -1229,50 +1334,50 @@
             <span class="needle-hub" aria-hidden="true"></span>
           </div>
           <div class="compass-reading"><strong id="headingReadout">—</strong><span id="directionReadout">---</span></div>
-          <p class="dashboard-hint" id="compassStatus" role="status">Autorise le capteur pour lire le cap en temps réel.</p>
+          <p class="dashboard-hint" id="compassStatus" role="status">Active le capteur pour lire le cap.</p>
           <div class="bearing-callout" id="campBearingPanel" hidden>
             <span class="bearing-arrow" aria-hidden="true">↗</span>
-            <div><strong id="campBearingText">Camp : —</strong><span id="campDistanceText">Relèvement et distance affichés dès qu’une position GPS est disponible.</span></div>
+            <div><strong id="campBearingText">Camp : —</strong><span id="campDistanceText">Relèvement affiché dès qu’une position GPS est reçue.</span></div>
           </div>
         </article>
         <div>
           <article class="card">
-            <h3 class="section-heading"><span>Capteur du téléphone</span></h3>
-            <p class="muted">Sur iPhone, touche le bouton pour accorder la permission de mouvement. Le navigateur doit être ouvert en HTTPS.</p>
+            <h3 class="section-heading"><span>Capteur</span></h3>
+            <p class="muted">Active les capteurs de mouvement (HTTPS requis sur iOS).</p>
             <div class="button-row"><button type="button" id="enableCompass">Activer la boussole</button></div>
-            <p class="status-message" id="compassError" role="status">Aucun capteur n’a encore été détecté.</p>
+            <p class="status-message" id="compassError" role="status">Capteur en attente.</p>
           </article>
           <article class="card">
-            <h3 class="section-heading"><span>Point de départ</span><small id="campState">Non défini</small></h3>
-            <p class="muted">Enregistre ta position comme camp. La flèche verte indiquera le relèvement direct vers ce point.</p>
+            <h3 class="section-heading"><span>Camp de départ</span><small id="campState">Non défini</small></h3>
+            <p class="muted">Ancre ta position pour guider la flèche verte.</p>
             <div class="button-row">
               <button type="button" id="setCamp" class="secondary">Définir le camp ici</button>
               <button type="button" id="clearCamp" class="ghost">Effacer le camp</button>
             </div>
-            <p class="status-message" id="gpsStatus" role="status">La position GPS n’a pas encore été demandée.</p>
+            <p class="status-message" id="gpsStatus" role="status">GPS non demandé.</p>
           </article>
         </div>
       </div>
       <details class="card disclosure" id="returnPanel">
-        <summary>Retour au camp · assistance QrX16 <small class="sim-badge">simulation locale</small></summary>
+        <summary>Retour au camp · assistance QrX16 <small class="sim-badge">simulation</small></summary>
         <div class="return-grid">
           <div class="return-point"><span>Explorateur</span><strong id="returnExplorerPosition">Position inconnue</strong></div>
           <div class="return-point"><span>Camp</span><strong id="returnCampPosition">Camp non défini</strong></div>
           <div class="return-point"><span>Distance directe</span><strong id="returnDistance">—</strong></div>
-          <div class="return-point"><span>QrX16 · disponibilité</span><strong id="returnRobotStatus">Robot prêt · simulation</strong></div>
+          <div class="return-point"><span>QrX16</span><strong id="returnRobotStatus">Prêt · simulation</strong></div>
         </div>
-        <p class="status-message" id="returnRecommendation">Enregistre le camp et une position GPS pour calculer une direction de retour.</p>
-        <a class="route-link" id="routeLink" href="#" target="_blank" rel="noopener" hidden>Ouvrir l’itinéraire indicatif dans Google Maps</a>
+        <p class="status-message" id="returnRecommendation">Définis le camp et le GPS pour calculer le retour.</p>
+        <a class="route-link" id="routeLink" href="#" target="_blank" rel="noopener" hidden>Ouvrir dans Google Maps</a>
         <div class="robot-progress-track" role="meter" aria-label="Progression simulée de QrX16" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="robotProgressBar"></span></div>
-        <p class="note" id="robotPositionText">Position robot inconnue · appareil non relié à QrX16.</p>
+        <p class="note" id="robotPositionText">Robot en veille · non connecté.</p>
         <button type="button" class="secondary" id="sendRobot">Simuler l’envoi de QrX16 vers moi</button>
-        <details class="embedded-disclosure"><summary>Simuler aussi l’accompagnement au camp</summary><button type="button" class="ghost" id="simulateAccompaniment">Lancer l’accompagnement</button></details>
+        <details class="embedded-disclosure"><summary>Simuler l’accompagnement au camp</summary><button type="button" class="ghost" id="simulateAccompaniment">Lancer l’accompagnement</button></details>
         <button type="button" class="secondary" id="demoReturn">Tester le retour au camp</button>
       </details>
     </section>
 
     <section class="page" id="page-water" data-page="water" aria-labelledby="waterTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Ressources</p><h2 id="waterTitle">Réserve d’eau</h2><p>Les volumes restent enregistrés sur l’appareil. Chaque prise et chaque remplissage ajuste le stock restant.</p></div>
+      <div class="page-head"><p class="eyebrow">Ressources</p><h2 id="waterTitle">Réserve d’eau</h2><p>Stock local ajusté à chaque prise ou remplissage.</p></div>
       <article class="card">
         <div class="water-top">
           <div class="water-stat"><span>Eau restante</span><strong id="waterRemaining">0,00 L</strong></div>
@@ -1280,59 +1385,59 @@
         </div>
         <div class="water-progress" id="waterProgress" role="meter" aria-label="Pourcentage de la réserve d’eau restante" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="waterProgressBar"></span></div>
         <div class="chip-row"><span class="chip" id="waterPercent">0 % de la réserve</span><span class="chip" id="waterDays">Autonomie : —</span><span class="chip" id="waterDailyTarget">Objectif : —</span></div>
-        <p class="status-message" id="waterAlert" role="status">Suivi de la réserve prêt.</p>
+        <p class="status-message" id="waterAlert" role="status">Suivi prêt.</p>
       </article>
       <article class="card">
-        <h3 class="section-heading"><span>Enregistrer une action</span><small>un geste = une mise à jour</small></h3>
+        <h3 class="section-heading"><span>Enregistrer une action</span><small>1 geste = mise à jour</small></h3>
         <div class="water-shortcuts">
           <button type="button" data-water="drink" data-liters="0.25">+250 ml<span>J’ai bu</span></button>
           <button type="button" data-water="drink" data-liters="0.5">+500 ml<span>J’ai bu</span></button>
           <button type="button" id="customDrink" class="secondary">J’ai bu<span>Autre quantité</span></button>
-          <button type="button" id="refillWater" class="secondary">J’ai rempli ma gourde<span>Ajouter le volume de la gourde</span></button>
+          <button type="button" id="refillWater" class="secondary">Remplir gourde<span>Ajouter le plein</span></button>
         </div>
       </article>
       <details class="card disclosure">
         <summary>Paramètres de réserve</summary>
         <div class="field-grid">
           <div class="field"><label for="waterTotalInput">Réserve restante maintenant (L)</label><input id="waterTotalInput" type="number" min="0" step="0.1" inputmode="decimal"></div>
-          <div class="field"><label for="dailyWaterInput">Consommation prévue par jour (L)</label><input id="dailyWaterInput" type="number" min="0.1" step="0.1" inputmode="decimal"></div>
-          <div class="field"><label for="bottleInput">Contenance de la gourde (L)</label><input id="bottleInput" type="number" min="0.1" step="0.05" inputmode="decimal"></div>
+          <div class="field"><label for="dailyWaterInput">Consommation prévue / jour (L)</label><input id="dailyWaterInput" type="number" min="0.1" step="0.1" inputmode="decimal"></div>
+          <div class="field"><label for="bottleInput">Contenance gourde (L)</label><input id="bottleInput" type="number" min="0.1" step="0.05" inputmode="decimal"></div>
         </div>
-        <div class="button-row"><button type="button" id="saveWaterSettings" class="secondary">Enregistrer les paramètres</button><button type="button" id="resetWater" class="danger">Réinitialiser le suivi</button></div>
+        <div class="button-row"><button type="button" id="saveWaterSettings" class="secondary">Enregistrer</button><button type="button" id="resetWater" class="danger">Réinitialiser</button></div>
       </details>
       <details class="card disclosure">
-        <summary>Historique quotidien · 30 jours</summary>
+        <summary>Historique · 30 jours</summary>
         <ul class="history-list" id="waterHistory"><li class="muted">Aucune journée enregistrée.</li></ul>
       </details>
     </section>
 
     <section class="page" id="page-track" data-page="track" aria-labelledby="trackTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Mémoire du terrain</p><h2 id="trackTitle">Suivi de parcours GPS</h2><p>Les points sont conservés localement. La carte schématique montre les parcours mémorisés et les repères posés.</p></div>
+      <div class="page-head"><p class="eyebrow">Parcours GPS</p><h2 id="trackTitle">Suivi de parcours</h2><p>Tracé et repères enregistrés sur l’appareil.</p></div>
       <article class="card">
         <div class="section-heading"><h3>Enregistrement</h3><small id="trackStatus">À l’arrêt</small></div>
         <div class="button-row">
           <button type="button" id="trackStart">Démarrer / reprendre</button>
-          <button type="button" id="trackPause" class="secondary">Mettre en pause</button>
-          <button type="button" id="trackStop" class="danger">Arrêter et sauvegarder</button>
+          <button type="button" id="trackPause" class="secondary">Pause</button>
+          <button type="button" id="trackStop" class="danger">Arrêter &amp; sauver</button>
         </div>
-        <p class="status-message" id="trackError" role="status">Le GPS sera demandé au démarrage du parcours.</p>
+        <p class="status-message" id="trackError" role="status">GPS demandé au démarrage.</p>
         <div class="track-stats">
           <div class="track-stat"><span>Distance GPS</span><strong id="trackDistance">0 m</strong></div>
           <div class="track-stat"><span>Durée active</span><strong id="trackDuration">00:00</strong></div>
-          <div class="track-stat"><span>Dénivelé positif</span><strong id="trackGain">0 m</strong></div>
-          <div class="track-stat"><span>Dénivelé négatif</span><strong id="trackLoss">0 m</strong></div>
+          <div class="track-stat"><span>Dénivelé +</span><strong id="trackGain">0 m</strong></div>
+          <div class="track-stat"><span>Dénivelé −</span><strong id="trackLoss">0 m</strong></div>
         </div>
       </article>
       <article class="card">
-        <div class="section-heading"><h3>Carte de la zone parcourue</h3><small>schéma local, sans fond de carte externe</small></div>
+        <div class="section-heading"><h3>Carte schématique</h3><small>Hors ligne</small></div>
         <div class="map-shell"><canvas id="routeMap" role="img" aria-label="Carte schématique du parcours GPS, du camp et des repères. Les repères sont aussi listés sous la carte."></canvas></div>
         <div class="map-legend" aria-label="Légende de la carte"><span><i class="legend-mark">D</i> Départ</span><span><i class="legend-mark">C</i> Camp</span><span><i class="legend-mark">E</i> Eau</span><span><i class="legend-mark">!</i> Danger</span></div>
         <div class="button-row">
-          <button type="button" data-marker="water" class="secondary">Marquer une source d’eau ici</button>
-          <button type="button" data-marker="danger" class="danger">Marquer un danger ici</button>
-          <button type="button" data-marker="camp" class="ghost">Marquer un camp ici</button>
+          <button type="button" data-marker="water" class="secondary">Marquer eau</button>
+          <button type="button" data-marker="danger" class="danger">Marquer danger</button>
+          <button type="button" data-marker="camp" class="ghost">Marquer camp</button>
         </div>
-        <p class="note" id="mapHint">Les marqueurs utilisent la dernière position GPS connue.</p>
+        <p class="note" id="mapHint">Utilise la dernière position GPS connue.</p>
       </article>
       <details class="card disclosure">
         <summary>Parcours sauvegardés · <span id="savedTrackCount">0 parcours</span></summary>
@@ -1342,12 +1447,12 @@
     </section>
 
     <section class="page" id="page-activity" data-page="activity" aria-labelledby="activityTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Effort et progression</p><h2 id="activityTitle">Activité physique</h2><p>Les pas viennent du capteur de mouvement ou peuvent être ajoutés manuellement. Calories et graisse sont des estimations.</p></div>
+      <div class="page-head"><p class="eyebrow">Effort</p><h2 id="activityTitle">Activité physique</h2><p>Pas par capteur ou ajout manuel · estimations locales.</p></div>
       <article class="card">
-        <div class="section-heading"><h3>Compteur de pas</h3><small id="stepSensorStatus">Capteur inactif</small></div>
+        <div class="section-heading"><h3>Compteur de pas</h3><small id="stepSensorStatus">Inactif</small></div>
         <div class="activity-big"><strong id="stepsToday">0</strong><span>pas aujourd’hui</span></div>
-        <div class="button-row"><button type="button" id="enableSteps">Activer le capteur de mouvement</button><button type="button" id="manualStep" class="secondary">Ajouter 1 pas</button></div>
-        <p class="status-message" id="stepError" role="status">Autorise le mouvement sur le téléphone, ou utilise l’ajout manuel.</p>
+        <div class="button-row"><button type="button" id="enableSteps">Activer le capteur</button><button type="button" id="manualStep" class="secondary">+1 pas</button></div>
+        <p class="status-message" id="stepError" role="status">Autorise le capteur ou utilise l’ajout manuel.</p>
       </article>
       <article class="card">
         <h3 class="section-heading"><span>Résumé du jour</span><small id="activityDate">Aujourd’hui</small></h3>
@@ -1357,76 +1462,76 @@
           <div class="activity-stat"><span>Graisse théorique</span><strong id="fatEstimate">0 g</strong></div>
           <div class="activity-stat"><span>Dénivelé GPS</span><strong id="activityElevation">0 m</strong></div>
         </div>
-        <p class="note">7700 kcal ≈ 1 kg de graisse : repère théorique seulement, pas une mesure corporelle ni une promesse de perte de poids.</p>
+        <p class="note">Repère théorique (7700 kcal ≈ 1 kg) · estimation indicative uniquement.</p>
       </article>
       <details class="card disclosure">
-        <summary>Résumé des 7 derniers jours</summary>
+        <summary>7 derniers jours</summary>
         <div class="week-bars" id="weekBars" role="img" aria-label="Graphique des pas quotidiens sur sept jours"></div>
         <div class="activity-grid" style="margin-top:12px">
-          <div class="activity-stat"><span>Pas cette semaine</span><strong id="weekSteps">0</strong></div>
-          <div class="activity-stat"><span>Distance cette semaine</span><strong id="weekDistance">0 km</strong></div>
-          <div class="activity-stat"><span>Calories cette semaine</span><strong id="weekCalories">0 kcal</strong></div>
+          <div class="activity-stat"><span>Pas semaine</span><strong id="weekSteps">0</strong></div>
+          <div class="activity-stat"><span>Distance semaine</span><strong id="weekDistance">0 km</strong></div>
+          <div class="activity-stat"><span>Calories semaine</span><strong id="weekCalories">0 kcal</strong></div>
           <div class="activity-stat"><span>Graisse théorique</span><strong id="weekFat">0 g</strong></div>
         </div>
       </details>
       <details class="card disclosure">
-        <summary>Profil et paramètres d’estimation</summary>
+        <summary>Profil &amp; estimation</summary>
         <div class="field-grid">
           <div class="field"><label for="weightInput">Poids (kg)</label><input id="weightInput" type="number" min="25" max="250" step="0.1" inputmode="decimal"></div>
           <div class="field"><label for="heightInput">Taille (cm)</label><input id="heightInput" type="number" min="100" max="230" step="1" inputmode="numeric"></div>
           <div class="field"><label for="strideInput">Longueur de pas (cm)</label><input id="strideInput" type="number" min="30" max="150" step="1" inputmode="numeric"></div>
         </div>
         <div class="button-row"><button type="button" id="saveProfile" class="secondary">Enregistrer le profil</button></div>
-        <p class="note">Le profil reste sur cet appareil. Estimation marche : poids × distance × coefficient lié à la taille, avec correction du dénivelé GPS.</p>
+        <p class="note">Profil local · calcul selon taille, distance et dénivelé GPS.</p>
       </details>
     </section>
 
     <section class="page" id="page-weather" data-page="weather" aria-labelledby="weatherTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Conditions extérieures</p><h2 id="weatherTitle">Météo et évolution</h2><p>Open-Meteo fournit les données en ligne. La dernière réponse est gardée sur l’appareil pour consultation hors connexion.</p></div>
+      <div class="page-head"><p class="eyebrow">Météo</p><h2 id="weatherTitle">Conditions &amp; prévisions</h2><p>Open-Meteo avec cache hors ligne sur cet appareil.</p></div>
       <article class="card">
-        <div class="section-heading"><h3>Conditions actuelles</h3><small id="weatherUpdated">Pas de données en cache</small></div>
+        <div class="section-heading"><h3>En ce moment</h3><small id="weatherUpdated">Aucun cache</small></div>
         <div class="weather-current">
           <div class="weather-icon" id="weatherIcon" aria-hidden="true"><svg class="icon"><use href="#i-weather-cloud"></use></svg></div>
-          <div><p class="weather-temp" id="weatherTemperature">—°</p><p class="weather-description" id="weatherDescription">Charge la météo pour afficher les conditions.</p></div>
+          <div><p class="weather-temp" id="weatherTemperature">—°</p><p class="weather-description" id="weatherDescription">Météo non chargée.</p></div>
         </div>
         <div class="weather-grid">
           <div class="activity-stat"><span>Humidité</span><strong id="weatherHumidity">—</strong></div>
           <div class="activity-stat"><span>Vent / rafales</span><strong id="weatherWind">—</strong></div>
           <div class="activity-stat"><span>Précipitations</span><strong id="weatherRain">—</strong></div>
-          <div class="activity-stat"><span>Soleil · lever / coucher</span><strong id="weatherSun">—</strong></div>
+          <div class="activity-stat"><span>Soleil</span><strong id="weatherSun">—</strong></div>
         </div>
-        <p class="status-message" id="weatherStatus" role="status">La météo n’a pas encore été chargée.</p>
+        <p class="status-message" id="weatherStatus" role="status">En attente d’actualisation.</p>
       </article>
       <details class="card disclosure">
         <summary>Prévisions · 5 jours</summary>
-        <div class="forecast-list" id="forecastList"><p class="muted">Prévisions indisponibles sans données chargées.</p></div>
+        <div class="forecast-list" id="forecastList"><p class="muted">Charge la météo pour afficher les 5 jours.</p></div>
       </details>
       <article class="card">
         <h3 class="section-heading"><span>Alertes météo</span></h3>
-        <ul class="alert-list" id="weatherAlerts"><li class="safe">Charge la météo pour vérifier les risques.</li></ul>
+        <ul class="alert-list" id="weatherAlerts"><li class="safe">Aucune alerte active.</li></ul>
       </article>
       <details class="card disclosure">
-        <summary>Position météo et actualisation</summary>
+        <summary>Position &amp; actualisation</summary>
         <div class="field-grid">
           <div class="field"><label for="weatherLat">Latitude</label><input id="weatherLat" type="number" min="-90" max="90" step="0.0001" inputmode="decimal"></div>
           <div class="field"><label for="weatherLon">Longitude</label><input id="weatherLon" type="number" min="-180" max="180" step="0.0001" inputmode="decimal"></div>
         </div>
-        <div class="button-row"><button type="button" id="loadWeather">Actualiser la météo</button><button type="button" id="weatherAtGps" class="secondary">Utiliser ma position GPS</button></div>
+        <div class="button-row"><button type="button" id="loadWeather">Actualiser la météo</button><button type="button" id="weatherAtGps" class="secondary">Ma position GPS</button></div>
       </details>
       <details class="card disclosure">
-        <summary>Historique météo · 90 dernières consultations</summary>
+        <summary>Historique · 90 relevés</summary>
         <ul class="history-list" id="weatherHistory"><li class="muted">Aucun relevé conservé.</li></ul>
       </details>
     </section>
 
     <section class="page" id="page-camp" data-page="camp" aria-labelledby="campTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Jumeau numérique · simulation</p><h2 id="campTitle">Camp Namib</h2><p>Sélectionne un équipement pour consulter son état, ses données simulées et ses anomalies détectées.</p></div>
+      <div class="page-head"><p class="eyebrow">Jumeau numérique · simulation</p><h2 id="campTitle">Camp Namib</h2><p>État simulé des équipements et scénarios d’incident.</p></div>
       <article class="card camp-console">
         <div class="camp-overview">
           <div class="camp-overview-copy">
             <p class="camp-kicker">POSTE DE TERRAIN · NAMIB</p>
             <h3>Le camp, en un regard</h3>
-            <p>Surveille les ressources et l’état des équipements depuis un seul panneau.</p>
+            <p>Ressources et modules sur un seul panneau.</p>
             <span class="camp-demo-badge">Données de démonstration</span>
           </div>
           <div class="camp-energy-panel">
@@ -1435,22 +1540,22 @@
               <span class="camp-energy-icon" aria-hidden="true"><svg class="icon"><use href="#i-sun"></use></svg></span>
             </div>
             <div class="water-progress" id="campEnergyMeter" role="meter" aria-label="Énergie disponible au camp" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78"><span id="campEnergyBar"></span></div>
-            <p id="campEnergyText">Énergie du camp · panneaux solaires et éolienne simulés.</p>
+            <p id="campEnergyText">Solaire et éolien simulés.</p>
           </div>
         </div>
         <div class="iot-scenario-panel">
           <div class="section-heading"><h3>Scénarios de terrain</h3><small>Jumeau numérique</small></div>
-          <p class="note">Déclenche des événements simulés pour voir les alertes, les recommandations et le journal réagir.</p>
+          <p class="note">Déclenche un incident pour tester alertes et conseils.</p>
           <div class="iot-scenarios" role="group" aria-label="Scénarios IoT simulés">
             <button type="button" class="secondary" data-iot-scenario="snake"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>Détection CH2019</button>
             <button type="button" class="secondary" data-iot-scenario="storm"><svg class="icon" aria-hidden="true"><use href="#i-weather-storm"></use></svg>Orage imminent</button>
             <button type="button" class="secondary" data-iot-scenario="power"><svg class="icon" aria-hidden="true"><use href="#i-activity"></use></svg>Panne énergie</button>
             <button type="button" class="secondary" data-iot-scenario="reset"><svg class="icon" aria-hidden="true"><use href="#i-history"></use></svg>Réinitialiser</button>
           </div>
-          <p class="status-message iot-scenario-status" id="iotScenarioStatus" role="status" aria-live="polite">Aucun événement de démonstration actif.</p>
+          <p class="status-message iot-scenario-status" id="iotScenarioStatus" role="status" aria-live="polite">Aucun événement actif.</p>
         </div>
         <div class="camp-equipment-heading">
-          <div><h3>Équipements du camp</h3><p>Sélectionne un module pour afficher son état.</p></div>
+          <div><h3>Équipements</h3><p>Touche un module pour inspecter son état.</p></div>
           <span class="camp-module-count">6 modules</span>
         </div>
         <div class="camp-equipment-grid" role="group" aria-label="Équipements simulés du camp">
@@ -1464,7 +1569,7 @@
           </button>
           <button type="button" class="camp-equipment" data-equipment="wind" aria-label="Éolienne : ouvrir l’état et les anomalies" aria-pressed="false">
             <span class="camp-equipment-top"><span class="camp-equipment-icon"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V14m0 0L7 8m9 6 10-7m-10 7V3m-4 25h8"/><circle cx="16" cy="14" r="2.5"/></svg></span><span class="camp-equipment-arrow" aria-hidden="true">↗</span></span>
-            <span class="camp-equipment-copy"><strong>Éolienne</strong><span class="camp-equipment-state" id="twinWindState">12 km/h · PRODUCTION SIMULÉE</span></span>
+            <span class="camp-equipment-copy"><strong>Éolienne</strong><span class="camp-equipment-state" id="twinWindState">12 km/h · SIMULÉ</span></span>
           </button>
           <button type="button" class="camp-equipment" data-equipment="water" aria-label="Réservoir d’eau : ouvrir l’état et les anomalies" aria-pressed="false">
             <span class="camp-equipment-top"><span class="camp-equipment-icon"><svg class="icon" aria-hidden="true"><use href="#i-drop"></use></svg></span><span class="camp-equipment-arrow" aria-hidden="true">↗</span></span>
@@ -1479,18 +1584,18 @@
             <span class="camp-equipment-copy"><strong>Station CH2019</strong><span class="camp-equipment-state" id="twinChState">EN VEILLE · SIMULÉ</span></span>
           </button>
         </div>
-        <div class="equipment-detail" id="equipmentDetail" aria-live="polite"><strong id="equipmentTitle">Choisis un équipement</strong><p id="equipmentDescription">Son état, ses mesures simulées et les anomalies apparaîtront ici.</p></div>
-        <p class="camp-footnote">Maquette locale · aucun équipement réel n’est connecté.</p>
+        <div class="equipment-detail" id="equipmentDetail" aria-live="polite"><strong id="equipmentTitle">Choisis un module</strong><p id="equipmentDescription">État et mesures simulées affichés ici.</p></div>
+        <p class="camp-footnote">Maquette locale · aucun équipement réel connecté.</p>
       </article>
     </section>
 
     <section class="page" id="page-history" data-page="history" aria-labelledby="historyTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Boîte noire locale · tampon 30 min</p><h2 id="historyTitle">Historique intelligent</h2><p>Mesures espacées, alertes, conseils, actions, modes et positions disponibles sont horodatés sur cet appareil.</p></div>
+      <div class="page-head"><p class="eyebrow">Boîte noire · 30 min</p><h2 id="historyTitle">Historique</h2><p>Événements et alertes horodatés sur cet appareil.</p></div>
       <article class="card">
         <div class="section-heading"><h3>Évolution de la vigilance</h3><small id="historySummary">Aucune mesure</small></div>
         <div class="history-chart-wrap"><canvas id="vigilanceHistoryChart" role="img" aria-label="Graphique chronologique des scores de vigilance des 30 dernières minutes"></canvas></div>
         <div class="history-legend"><span>Score 65 · expert</span><span>Score 40 · critique</span></div>
-        <div class="button-row"><button type="button" id="exportBlackbox">Exporter la boîte noire en JSON</button><button type="button" class="secondary" id="clearBlackbox">Effacer l’historique local</button></div>
+        <div class="button-row"><button type="button" id="exportBlackbox">Exporter en JSON</button><button type="button" class="secondary" id="clearBlackbox">Effacer</button></div>
       </article>
       <details class="card disclosure">
         <summary>Chronologie · <span id="timelineCount">0 événement</span></summary>
@@ -1499,25 +1604,25 @@
     </section>
 
     <section class="page" id="page-forum" data-page="forum" aria-labelledby="forumTitle" hidden>
-      <div class="page-head"><p class="eyebrow">Espace communautaire · séparé du cockpit</p><h2 id="forumTitle">Survival Community</h2><p>Partage un conseil ou une expérience, pose une question et soutiens les autres membres.</p></div>
-      <p class="status-message attention">Forum local de démonstration : les publications sont stockées uniquement sur cet appareil. Elles ne sont pas visibles par une communauté distante.</p>
+      <div class="page-head"><p class="eyebrow">Communauté locale</p><h2 id="forumTitle">Survival Community</h2><p>Notes et conseils enregistrés sur cet appareil.</p></div>
+      <p class="status-message attention">Mode local : publications visibles uniquement ici.</p>
       <article class="card">
-        <div class="section-heading"><h3>Rechercher une discussion</h3></div>
+        <div class="section-heading"><h3>Rechercher</h3></div>
         <div class="field-grid">
           <div class="field"><label for="forumSearch">Mot-clé</label><input id="forumSearch" type="search" placeholder="eau, orientation, abri…"></div>
-          <div class="field"><label for="forumCategoryFilter">Catégorie</label><select id="forumCategoryFilter"><option value="">Toutes les catégories</option></select></div>
+          <div class="field"><label for="forumCategoryFilter">Catégorie</label><select id="forumCategoryFilter"><option value="">Toutes</option></select></div>
         </div>
       </article>
       <details class="card disclosure">
-        <summary>Créer une publication</summary>
+        <summary>Nouvelle publication</summary>
         <form id="createPostForm">
         <div class="field-grid">
-          <div class="field"><label for="forumAuthor">Nom affiché (facultatif)</label><input id="forumAuthor" maxlength="40" placeholder="Anonyme"></div>
+          <div class="field"><label for="forumAuthor">Nom (facultatif)</label><input id="forumAuthor" maxlength="40" placeholder="Anonyme"></div>
           <div class="field"><label for="forumCategory">Catégorie</label><select id="forumCategory" required></select></div>
         </div>
-        <div class="field" style="margin-top:10px"><label for="forumTitleInput">Titre</label><input id="forumTitleInput" maxlength="100" required placeholder="Résume ta question ou ton expérience"></div>
-        <div class="field" style="margin-top:10px"><label for="forumBodyInput">Message</label><textarea id="forumBodyInput" maxlength="1600" required placeholder="Partage les détails utiles, sans publier d’informations personnelles sensibles."></textarea></div>
-        <div class="button-row"><button type="submit">Publier sur cet appareil</button></div>
+        <div class="field" style="margin-top:10px"><label for="forumTitleInput">Titre</label><input id="forumTitleInput" maxlength="100" required placeholder="Titre de ton message"></div>
+        <div class="field" style="margin-top:10px"><label for="forumBodyInput">Message</label><textarea id="forumBodyInput" maxlength="1600" required placeholder="Conseil ou question (sans donnée personnelle)…"></textarea></div>
+        <div class="button-row"><button type="submit">Publier localement</button></div>
         </form>
       </details>
       <section aria-labelledby="forumPostsTitle">
@@ -1528,9 +1633,9 @@
 
     <section class="page" id="page-casino" data-page="casino" aria-labelledby="casinoTitle" hidden>
       <div class="page-head">
-        <p class="eyebrow">Théorie des jeux &amp; survie · 0 € · aucun argent réel</p>
+        <p class="eyebrow">Théorie des jeux · 0 € · virtuel</p>
         <h2 id="casinoTitle">Le Salon du Mirage</h2>
-        <p>Détourne la science du hasard (critère de Kelly, ruine du joueur, asymétrie d’information) pour affronter le Croupier IA sur tes vraies données de terrain.</p>
+        <p>Affronte le Croupier IA sur tes données Namib (Kelly, Ruine du Joueur, mirages).</p>
       </div>
 
       <article class="casino-hud" aria-label="Profil joueur et jetons">
@@ -1539,7 +1644,7 @@
           <div class="casino-hud-copy">
             <p class="eyebrow" id="casinoRankLabel">Rang · Apprenti Pisteur</p>
             <h3 id="casinoAvatarTitle">As de Pique · Éclaireur</h3>
-            <p id="casinoAiStyleNote">IA adaptative : calibre ses mirages et compare vos mises au critère de Kelly.</p>
+            <p id="casinoAiStyleNote">Calibre ses mirages et compare tes mises à Kelly.</p>
           </div>
         </div>
         <div class="casino-hud-stats">
@@ -1551,8 +1656,8 @@
 
       <article class="card" style="margin-top:12px">
         <div class="section-heading">
-          <h3>Cotes bayésiennes &amp; indice de Kelly en direct</h3>
-          <small id="casinoModelSource">Calcul mathématique + télémétrie Namib</small>
+          <h3>Cotes bayésiennes en direct</h3>
+          <small id="casinoModelSource">Télémétrie Namib</small>
         </div>
         <div class="odds-bar-wrap">
           <div class="odds-stacked" role="img" aria-label="Cotes de survie en direct">
@@ -1566,11 +1671,11 @@
             <span><i class="odds-dot" style="background:#c9463d"></i><span id="casinoOddsCrit">Critique : 7 %</span></span>
           </div>
         </div>
-        <p class="note" id="casinoOddsHint">Plus tu coches la checklist, conserves ton eau et définis le camp, plus ta cote sûre grimpe.</p>
+        <p class="note" id="casinoOddsHint">Eau, camp et checklist améliorent ta cote sûre.</p>
       </article>
 
       <div class="casino-subtabs" role="tablist" aria-label="Ateliers du Salon du Mirage">
-        <button type="button" role="tab" class="casino-subtab" id="casinoTabBluff" data-casino-mode="bluff" aria-selected="true"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-suit-spade"></use></svg>Bluff du Mirage · Kelly</button>
+        <button type="button" role="tab" class="casino-subtab" id="casinoTabBluff" data-casino-mode="bluff" aria-selected="true"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-suit-spade"></use></svg>Bluff &amp; Kelly</button>
         <button type="button" role="tab" class="casino-subtab" id="casinoTabRoulette" data-casino-mode="roulette" aria-selected="false"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg>Roue &amp; Ruine</button>
         <button type="button" role="tab" class="casino-subtab" id="casinoTabTcg" data-casino-mode="tcg" aria-selected="false"><svg class="icon" aria-hidden="true"><use href="#i-cards"></use></svg>Arcanes IA</button>
       </div>
@@ -1578,26 +1683,26 @@
       <!-- MODE 1 : LE BLUFF DU MIRAGE & CRITÈRE DE KELLY -->
       <section class="felt-table" id="casinoPanelBluff" role="tabpanel" aria-labelledby="casinoTabBluff">
         <div class="section-heading">
-          <h3>Main d’Asymétrie · Détecter le Mirage</h3>
-          <small id="casinoHandNumber">Main #1 · Croupier QrX16</small>
+          <h3>Détecter le Mirage</h3>
+          <small id="casinoHandNumber">Main #1 · QrX16</small>
         </div>
         <div class="croupier-bubble">
           <div class="croupier-avatar" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-croupier"></use></svg></div>
           <div>
-            <strong id="croupierPersonality">QrX16 · Croupier Bayésien Adaptatif</strong>
-            <p id="croupierSpeech">Analyse de tes capteurs en cours… Calibre ta mise avant de trancher.</p>
+            <strong id="croupierPersonality">QrX16 · Croupier IA</strong>
+            <p id="croupierSpeech">Analyse en cours… Calibre ta mise avant de trancher.</p>
           </div>
         </div>
 
         <div class="cards-spread" id="casinoHandCards" aria-label="Cartes de télémétrie et carte Mirage cachée"></div>
 
         <div class="kelly-box" aria-live="polite">
-          <span>Critère de Kelly IA (allocation anti-ruine) : <strong id="casinoKellyHint">calcul en cours…</strong></span>
+          <span>Kelly anti-ruine : <strong id="casinoKellyHint">calcul…</strong></span>
           <button type="button" class="casino-chip-btn" id="casinoKellyStakeBtn" data-stake="kelly" aria-pressed="false">Mise Kelly</button>
         </div>
 
         <div class="stake-bar" role="group" aria-label="Mise virtuelle en jetons">
-          <span>Mise (jetons virtuels) :</span>
+          <span>Mise :</span>
           <button type="button" class="casino-chip-btn" data-stake="10" aria-pressed="true">10 jetons</button>
           <button type="button" class="casino-chip-btn" data-stake="25" aria-pressed="false">25 jetons</button>
           <button type="button" class="casino-chip-btn" data-stake="50" aria-pressed="false">50 jetons</button>
@@ -1605,19 +1710,19 @@
         </div>
 
         <div class="felt-actions">
-          <button type="button" id="casinoActionCall"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Engager (Suivre)</button>
+          <button type="button" id="casinoActionCall"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Engager</button>
           <button type="button" class="secondary" id="casinoActionBluff"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>Contester le Mirage</button>
-          <button type="button" class="ghost" id="casinoActionFold" style="color:#fff;border-color:rgba(255,255,255,.4)"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>Sécuriser (Prudence)</button>
+          <button type="button" class="ghost" id="casinoActionFold" style="color:#fff;border-color:rgba(255,255,255,.4)"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>Sécuriser</button>
         </div>
 
         <div class="felt-debrief" id="casinoBluffDebrief" hidden aria-live="polite">
-          <h4 id="casinoDebriefTitle">Verdict de la main</h4>
+          <h4 id="casinoDebriefTitle">Verdict</h4>
           <p id="casinoDebriefBody"></p>
           <p class="note" id="casinoDebriefMath"></p>
           <p class="note" id="casinoDebriefKelly"></p>
           <div class="button-row">
             <button type="button" id="casinoNextHand">Nouvelle main</button>
-            <button type="button" class="secondary" id="casinoApplyHabit" hidden>Appliquer ce réflexe dans Namib</button>
+            <button type="button" class="secondary" id="casinoApplyHabit" hidden>Appliquer dans Namib</button>
           </div>
         </div>
       </section>
@@ -1625,8 +1730,8 @@
       <!-- MODE 2 : ROULETTE DE SHANNON & RUINE DU JOUEUR -->
       <section class="felt-table" id="casinoPanelRoulette" role="tabpanel" aria-labelledby="casinoTabRoulette" hidden>
         <div class="section-heading">
-          <h3>Roue de l’Aléa &amp; Ruine du Joueur</h3>
-          <small id="rouletteLiveOddsLabel">Pondération en direct</small>
+          <h3>Roue &amp; Ruine du Joueur</h3>
+          <small id="rouletteLiveOddsLabel">En direct</small>
         </div>
         <div class="roulette-layout">
           <div class="roulette-wheel-wrap">
@@ -1634,27 +1739,27 @@
             <canvas id="rouletteCanvas" width="280" height="280" role="img" aria-label="Roue de l’aléa désertique pondérée par les probabilités de Namib"></canvas>
           </div>
           <div>
-            <p style="margin-top:0">La taille de chaque secteur reflète tes vrais risques Namib (eau, chaleur, énergie, checklist). Anticipe la zone tirée ou simule la trajectoire de Ruine du Joueur sur 5 étapes.</p>
+            <p style="margin-top:0">Secteurs pondérés par tes risques Namib. Prédis la zone ou simule 100 trajectoires.</p>
             <div class="bet-zone-grid" role="group" aria-label="Zone de prédiction">
               <button type="button" class="bet-zone-btn" data-roulette-zone="safe" aria-pressed="true">Favorable<br><small id="zoneOddsSafe">— %</small></button>
               <button type="button" class="bet-zone-btn" data-roulette-zone="warn" aria-pressed="false">Aléa modéré<br><small id="zoneOddsWarn">— %</small></button>
               <button type="button" class="bet-zone-btn" data-roulette-zone="crit" aria-pressed="false">Risque critique<br><small id="zoneOddsCrit">— %</small></button>
             </div>
             <div class="button-row">
-              <button type="button" id="spinRouletteBtn"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg>Lancer la roue (15 jetons)</button>
-              <button type="button" class="secondary" id="runMonteCarloBtn"><svg class="icon" aria-hidden="true"><use href="#i-activity"></use></svg>Simuler 100 trajectoires</button>
+              <button type="button" id="spinRouletteBtn"><svg class="icon" aria-hidden="true"><use href="#i-wheel"></use></svg>Lancer (15 jetons)</button>
+              <button type="button" class="secondary" id="runMonteCarloBtn"><svg class="icon" aria-hidden="true"><use href="#i-activity"></use></svg>100 trajectoires</button>
             </div>
           </div>
         </div>
         <div class="felt-debrief" id="rouletteResultBox" aria-live="polite" style="margin-top:14px">
           <h4 id="rouletteResultTitle">Prêt pour le tirage</h4>
-          <p id="rouletteResultBody">Lance la roue pour tester la résilience de ton expédition ou simule 100 trajectoires Monte-Carlo pour observer la probabilité de Ruine (réserve à 0).</p>
+          <p id="rouletteResultBody">Lance la roue ou simule 100 trajectoires pour évaluer le risque de ruine.</p>
           <div class="mc-canvas-wrap" id="monteCarloCanvasWrap" hidden>
             <canvas id="monteCarloCanvas" width="520" height="155" role="img" aria-label="Courbes Monte-Carlo de réserve sur 5 étapes face au seuil de ruine"></canvas>
           </div>
           <div class="monte-carlo-bars" id="monteCarloBars" hidden></div>
           <div class="button-row" id="rouletteActionRow" hidden>
-            <button type="button" class="secondary" id="rouletteApplyScenario">Simuler cet aléa dans le Cockpit</button>
+            <button type="button" class="secondary" id="rouletteApplyScenario">Simuler dans le Cockpit</button>
           </div>
         </div>
       </section>
@@ -1662,16 +1767,19 @@
       <!-- MODE 3 : ARCANES DU TERRAIN (TIRAGE EN CROIX IA) -->
       <section class="card" id="casinoPanelTcg" role="tabpanel" aria-labelledby="casinoTabTcg" hidden>
         <div class="section-heading">
-          <h3>Tirage en Croix IA &amp; Grimoire des Arcanes</h3>
-          <small id="tcgCollectionCount">0 / 12 arcanes forgés</small>
+          <h3>Tirage en Croix &amp; Arcanes</h3>
+          <small id="tcgCollectionCount">0 / 12 forgés</small>
         </div>
         <div class="felt-table" style="margin-bottom:14px">
           <div class="section-heading">
-            <h4>Tirage en Croix Adaptatif · Diagnostic en 3 cartes</h4>
+            <h4>Diagnostic en 3 cartes</h4>
             <small id="mysteryCardFocus">Analyse en direct</small>
           </div>
-          <p class="note">L’IA sélectionne 3 arcanes selon ton état Namib actuel : ton <strong>Atout</strong>, ton <strong>Angle Mort</strong> et l’<strong>Épreuve</strong> pour le corriger. Retourne chaque carte pour lire le diagnostic.</p>
+          <p class="note"><strong>Atout</strong>, <strong>Angle Mort</strong> et <strong>Épreuve</strong> tirés de ton état Namib.</p>
           <div class="tarot-cross-grid" id="tarotCrossGrid" aria-label="Tirage en croix en trois cartes"></div>
+          <div class="button-row" style="margin-bottom:10px">
+            <button type="button" class="secondary" id="tarotRevealAllBtn">Tout révéler</button>
+          </div>
           <p id="mysteryCardPrompt" style="font-weight:700"></p>
           <div class="button-row" id="mysteryCardChoices"></div>
           <p class="note" id="mysteryCardResult" aria-live="polite"></p>
@@ -1679,50 +1787,50 @@
 
         <div class="button-row" style="margin-bottom:12px">
           <button type="button" id="drawBoosterBtn"><svg class="icon" aria-hidden="true"><use href="#i-cards"></use></svg>Forger un Arcane (30 jetons)</button>
-          <button type="button" class="secondary" id="dailyChipsBtn"><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg>Ration quotidienne (+25 jetons)</button>
+          <button type="button" class="secondary" id="dailyChipsBtn"><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg>Ration (+25 jetons)</button>
         </div>
         <div class="tcg-grid" id="tcgDeckGrid" aria-label="Grimoire des arcanes tactiques de survie"></div>
       </section>
 
       <!-- AVATARS & STATISTIQUES IA -->
       <details class="card disclosure" style="margin-top:12px">
-        <summary>Avatars du Salon &amp; Profil appris par l’IA</summary>
-        <p class="note">Choisis ton avatar d’expédition. Les jetons ne servent qu’à l’entraînement et au déblocage ludique — aucune monnaie réelle.</p>
+        <summary>Avatars &amp; Profil IA</summary>
+        <p class="note">Jetons virtuels d’entraînement uniquement (0 €).</p>
         <div class="avatar-picker" id="casinoAvatarPicker" role="group" aria-label="Choisir un avatar thématisé"></div>
         <div class="metrics-grid">
           <div class="activity-stat"><span>Mains jouées</span><strong id="casinoStatHands">0</strong></div>
           <div class="activity-stat"><span>Mirages contestés</span><strong id="casinoStatBluffs">0</strong></div>
           <div class="activity-stat"><span>Taux de prudence</span><strong id="casinoStatCaution">0 %</strong></div>
-          <div class="activity-stat"><span>Précision de Kelly</span><strong id="casinoStatAggro">0 %</strong></div>
+          <div class="activity-stat"><span>Précision Kelly</span><strong id="casinoStatAggro">0 %</strong></div>
         </div>
-        <p class="note">Astuce secrète : essaie « 777 » dans l’Assistant de survie ou touche 7 fois la boussole du logo en haut.</p>
+        <p class="note">Bonus caché : tape « 777 » dans l’Assistant ou touche 7 fois la boussole en haut.</p>
       </details>
     </section>
 
     <section class="page chat-page" id="chatPanel" data-page="chat" aria-labelledby="chatTitle" role="region" hidden>
     <div class="chat-head">
-      <div class="chat-head-main"><span class="chat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-chat"></use></svg></span><div class="chat-head-copy"><h2 id="chatTitle">Assistant de survie</h2><p id="chatModeStatus">Guide local actif · IA réseau si configurée</p></div></div>
+      <div class="chat-head-main"><span class="chat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-chat"></use></svg></span><div class="chat-head-copy"><h2 id="chatTitle">Assistant</h2><p id="chatModeStatus">Guide local actif</p></div></div>
       <div class="chat-head-actions">
         <button type="button" class="secondary" id="voiceToggle" aria-label="Activer les commandes vocales" aria-pressed="false" title="Commandes vocales"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg></button>
         <button type="button" class="secondary" id="closeChat" aria-label="Retour à l’application" title="Retour"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
       </div>
     </div>
-    <p class="voice-status" id="voiceStatus" role="status" aria-live="polite">Commandes vocales inactives.</p>
+    <p class="voice-status" id="voiceStatus" role="status" aria-live="polite">Voix inactive.</p>
     <div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-relevant="additions text"></div>
     <div class="chat-suggestions" aria-label="Suggestions">
       <button type="button" class="secondary" data-suggestion="Comment filtrer et purifier de l’eau trouble ?"><svg class="icon" aria-hidden="true"><use href="#i-drop"></use></svg>Filtrer l’eau</button>
       <button type="button" class="secondary" data-suggestion="Comment faire un feu en sécurité ?"><svg class="icon" aria-hidden="true"><use href="#i-fire"></use></svg>Faire du feu</button>
       <button type="button" class="secondary" data-suggestion="Comment construire un petit abri ?"><svg class="icon" aria-hidden="true"><use href="#i-camp"></use></svg>Construire un abri</button>
     </div>
-    <p class="chat-safety-note">Guide local toujours disponible. IA distante optionnelle. En urgence réelle : contacte les secours.</p>
+    <p class="chat-safety-note">Guide local hors ligne · en urgence réelle, appelle les secours.</p>
     <form class="chat-compose" id="chatForm">
       <label class="sr-only" for="chatInput">Question à l’assistant</label>
-      <textarea id="chatInput" placeholder="Décris la situation…" maxlength="700" required></textarea>
+      <textarea id="chatInput" placeholder="Pose ta question…" maxlength="700" required></textarea>
       <button type="submit" id="sendChat" aria-label="Envoyer le message"><svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg></button>
     </form>
     <details class="chat-config">
-      <summary>Configurer un endpoint IA de confiance</summary>
-      <p>Le guide Namib répond hors ligne sur les questions de terrain. Le serveur local du projet peut activer une IA OpenAI par variable d’environnement : les derniers échanges et le contexte utile sont transmis au fournisseur. Une position connue peut faire partie du contexte. Ne saisis jamais de clé API dans cette page.</p>
+      <summary>Endpoint IA distant (optionnel)</summary>
+      <p>Répond hors ligne par défaut. Clé API gérée côté serveur uniquement (aucune clé ici).</p>
       <label class="sr-only" for="chatEndpoint">URL de l’endpoint IA</label>
       <input id="chatEndpoint" type="url" placeholder="https://mon-serveur.example/chat">
       <div class="button-row"><button type="button" class="secondary small" id="saveChatEndpoint">Enregistrer</button></div>
@@ -1761,44 +1869,44 @@
   </section>
 
   <dialog class="settings-dialog" id="settingsDialog" aria-labelledby="settingsTitle">
-    <div class="settings-head"><div><p class="eyebrow">Personnalisation et sécurité</p><h2 id="settingsTitle">Réglages</h2></div><button type="button" class="secondary" id="closeSettings" aria-label="Fermer les réglages">×</button></div>
+    <div class="settings-head"><div><p class="eyebrow">Réglages</p><h2 id="settingsTitle">Préférences</h2></div><button type="button" class="secondary" id="closeSettings" aria-label="Fermer les réglages">×</button></div>
     <section class="settings-section">
       <h3>Apparence</h3>
       <div class="button-row"><button type="button" id="themeToggle">Activer le mode sombre</button></div>
-      <div class="field"><label for="displayModeSelect">Mode d’affichage</label><select id="displayModeSelect"><option value="standard">Standard</option><option value="sun">Plein soleil · contraste renforcé</option><option value="night">Nuit</option></select></div>
-      <div class="field range-field"><label for="brightnessSlider"><span><svg class="icon inline-icon" aria-hidden="true"><use href="#i-sun"></use></svg> Luminosité de l’interface</span><output id="brightnessValue" for="brightnessSlider">100 %</output></label><input id="brightnessSlider" type="range" min="75" max="120" step="5" value="100"></div>
-      <p class="note">Le réglage modifie l’affichage de l’application, pas la luminosité physique de l’écran.</p>
+      <div class="field"><label for="displayModeSelect">Mode d’affichage</label><select id="displayModeSelect"><option value="standard">Standard</option><option value="sun">Plein soleil · contraste fort</option><option value="night">Nuit</option></select></div>
+      <div class="field range-field"><label for="brightnessSlider"><span><svg class="icon inline-icon" aria-hidden="true"><use href="#i-sun"></use></svg> Luminosité</span><output id="brightnessValue" for="brightnessSlider">100 %</output></label><input id="brightnessSlider" type="range" min="75" max="120" step="5" value="100"></div>
+      <p class="note">Ajuste le rendu de l’interface uniquement.</p>
     </section>
     <section class="settings-section">
       <h3>SOS par secouement</h3>
-      <label class="check-row"><input id="shakeToggle" type="checkbox"><span>Activer la détection du secouement</span></label>
+      <label class="check-row"><input id="shakeToggle" type="checkbox"><span>Activer le secouement</span></label>
       <div class="field range-field"><label for="shakeSensitivity"><span>Sensibilité</span><output id="sensitivityValue" for="shakeSensitivity">3 / 5</output></label><input id="shakeSensitivity" type="range" min="1" max="5" step="1" value="3"></div>
-      <p class="status-message" id="shakeStatus" role="status">Détection désactivée. Les capteurs ne sont demandés qu’après activation.</p>
+      <p class="status-message" id="shakeStatus" role="status">Détection désactivée.</p>
       <div class="button-row"><button type="button" id="testSos" class="secondary">Tester sans envoyer</button><button type="button" id="manualSos" class="danger">Déclencher un SOS</button></div>
       <label class="check-row"><input id="qgPriorityToggle" type="checkbox"><span>QG prioritaire dans la liste SOS</span></label>
       <div class="field-grid">
         <div class="field"><label for="qgNameInput">Nom du QG</label><input id="qgNameInput" maxlength="60" placeholder="QG Namib"></div>
         <div class="field"><label for="qgPhoneInput">Téléphone du QG</label><input id="qgPhoneInput" type="tel" autocomplete="tel"></div>
       </div>
-      <div class="button-row"><button type="button" class="secondary" id="saveQGContact">Enregistrer le QG prioritaire</button></div>
+      <div class="button-row"><button type="button" class="secondary" id="saveQGContact">Enregistrer le QG</button></div>
     </section>
     <section class="settings-section">
       <h3>Contacts d’urgence</h3>
-      <p class="note">Les contacts restent dans le stockage local. Le navigateur demandera une action explicite pour choisir des contacts du répertoire.</p>
+      <p class="note">Stockage local uniquement.</p>
       <form id="contactForm">
         <div class="field-grid">
           <div class="field"><label for="contactName">Nom</label><input id="contactName" maxlength="60" required></div>
           <div class="field"><label for="contactPhone">Téléphone</label><input id="contactPhone" type="tel" autocomplete="tel" required></div>
-          <div class="field"><label for="contactLat">Latitude partagée (facultative)</label><input id="contactLat" type="number" min="-90" max="90" step="0.0001" inputmode="decimal"></div>
-          <div class="field"><label for="contactLon">Longitude partagée (facultative)</label><input id="contactLon" type="number" min="-180" max="180" step="0.0001" inputmode="decimal"></div>
+          <div class="field"><label for="contactLat">Latitude (facultative)</label><input id="contactLat" type="number" min="-90" max="90" step="0.0001" inputmode="decimal"></div>
+          <div class="field"><label for="contactLon">Longitude (facultative)</label><input id="contactLon" type="number" min="-180" max="180" step="0.0001" inputmode="decimal"></div>
         </div>
-        <div class="button-row"><button type="submit" class="secondary">Ajouter le contact</button><button type="button" id="importContacts" class="secondary">Choisir dans le répertoire</button></div>
+        <div class="button-row"><button type="submit" class="secondary">Ajouter</button><button type="button" id="importContacts" class="secondary">Répertoire</button></div>
       </form>
-      <label class="check-row"><input id="smartNearestToggle" type="checkbox"><span>Ajouter le contact le plus proche si sa position partagée est enregistrée</span></label>
-      <p class="note">Le navigateur ne peut pas rechercher les positions de tes proches. La sélection intelligente utilise seulement les coordonnées qu’ils t’ont volontairement communiquées et que tu ajoutes ci-dessus.</p>
+      <label class="check-row"><input id="smartNearestToggle" type="checkbox"><span>Prioriser le contact le plus proche (coordonnées saisies)</span></label>
+      <p class="note">Utilise uniquement les coordonnées saisies manuellement ci-dessus.</p>
       <div id="emergencyContacts" class="contact-list"></div>
     </section>
-    <p class="settings-privacy">Le navigateur ne peut pas envoyer un SMS en arrière-plan. Le SOS prépare un message et ouvre le composeur SMS ; tu vérifies le destinataire et appuies sur Envoyer.</p>
+    <p class="settings-privacy">Le SOS prépare le SMS : tu valides toujours l’envoi dans ton app SMS.</p>
   </dialog>
 
   <div class="sos-overlay" id="sosOverlay" role="dialog" aria-modal="true" aria-labelledby="sosDialogTitle" tabindex="-1" hidden>
@@ -1906,7 +2014,7 @@
         royalFlushClaimed: false,
         unlockedCards: ["water_ration", "shade_rule", "camp_beacon"],
         mysteryAnsweredDate: "",
-        aiProfile: { handsPlayed: 0, calls: 0, folds: 0, bluffChallenges: 0, bluffsCaught: 0, bluffRate: 0.42 }
+        aiProfile: { handsPlayed: 0, calls: 0, folds: 0, bluffChallenges: 0, bluffsCaught: 0, kellyCalibrated: 0, bluffRate: 0.42 }
       }
     });
     function loadState() {
@@ -3798,13 +3906,14 @@
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify({ messages: messages, context: context })
         });
-        if (!response.ok) throw new Error("HTTP " + response.status);
-        const data = await response.json();
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.error || ("HTTP " + response.status));
         const reply = data.reply || (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content);
         if (!reply || typeof reply !== "string") throw new Error("Format de réponse non reconnu");
         return { text: reply, remote: true };
       } catch (error) {
-        return { text: localSurvivalGuide(question) + "\n\nL’endpoint IA est indisponible ; réponse locale utilisée.", remote: false };
+        const reason = error && error.message && !/^HTTP /.test(error.message) ? error.message : "Endpoint IA indisponible ; réponse locale utilisée.";
+        return { text: localSurvivalGuide(question) + "\n\n" + reason, remote: false };
       }
     }
     async function submitChat(text) {
@@ -4202,6 +4311,18 @@
     $("mcpShareToggle").addEventListener("click", () => { if (mcpBridgeEnabled) void disableMcpBridge(); else enableMcpBridge(); });
     $("mcpApproveAction").addEventListener("click", () => { void settleMcpAction(true); });
     $("mcpRejectAction").addEventListener("click", () => { void settleMcpAction(false); });
+    if ($("mcpEndpointUrl")) {
+      const mcpHttpUrl = (location.protocol.startsWith("http") ? location.origin : "http://127.0.0.1:4173") + "/mcp";
+      $("mcpEndpointUrl").textContent = mcpHttpUrl;
+      $("copyMcpUrl").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(mcpHttpUrl);
+          notify("URL MCP HTTP copiée : " + mcpHttpUrl);
+        } catch {
+          window.prompt("Copie l’URL MCP HTTP :", mcpHttpUrl);
+        }
+      });
+    }
     $("setCamp").addEventListener("click", () => getCurrentPosition(() => {
       state.camp = { latitude: state.lastPosition.latitude, longitude: state.lastPosition.longitude, altitude: state.lastPosition.altitude, at: isoNow() };
       saveState(); renderAll(); journalEvent("action", "Point de départ enregistré comme camp."); notify("Point de départ enregistré comme camp.");
@@ -4570,32 +4691,33 @@
     }
 
     // =========================================================================
-    // TABLE DU CROUPIER IA · CASINO DÉTOURNÉ (0 € · PROBABILITÉS, BLUFF & TCG)
+    // LE SALON DU MIRAGE · CRITÈRE DE KELLY, RUINE DU JOUEUR & ARCANES IA (0 €)
     // =========================================================================
     const CASINO_AVATARS = [
-      { id: "spade", symbol: "♠", title: "As de Pique · Éclaireur" },
-      { id: "heart", symbol: "♥", title: "Dame de Cœur · Hydratation" },
-      { id: "diamond", symbol: "♦", title: "Roi de Carreau · Stratège" },
-      { id: "club", symbol: "♣", title: "Valet de Trèfle · Pisteur" },
-      { id: "joker", symbol: "🃏", title: "Joker · Maître du Bluff" }
+      { id: "spade", icon: "i-suit-spade", title: "As de Pique · Éclaireur" },
+      { id: "heart", icon: "i-suit-heart", title: "Dame de Cœur · Hydratation" },
+      { id: "diamond", icon: "i-suit-diamond", title: "Roi de Carreau · Stratège" },
+      { id: "club", icon: "i-suit-club", title: "Valet de Trèfle · Pisteur" },
+      { id: "joker", icon: "i-croupier", title: "Automate · Maître de Kelly" }
     ];
     const CASINO_TCG_CARDS = [
-      { id: "water_ration", suit: "♥", name: "Ration Isotherme", rarity: "Commune", rule: "Fractionne tes prises : 250 ml toutes les 45 min sous forte chaleur.", check: () => state.eau_restante >= 1.5, okText: "Réserve ≥ 1,5 L", warnText: "Réserve sous 1,5 L" },
-      { id: "shade_rule", suit: "♠", name: "Protocole Ombre 42°C", rarity: "Commune", rule: "À 42 °C ou plus, chaque pause à l’ombre divise le stress thermique.", check: () => currentEnvironment().temperature < 42, okText: "Sous 42 °C", warnText: "Chaleur ≥ 42 °C" },
-      { id: "camp_beacon", suit: "♣", name: "Balise de Retour", rarity: "Commune", rule: "Enregistre le point de camp avant toute sortie pour activer le relèvement.", check: () => Boolean(state.camp), okText: "Camp enregistré", warnText: "Camp non défini" },
-      { id: "qrx16_relay", suit: "♦", name: "Relais QrX16", rarity: "Rare", rule: "Maintiens la batterie simulée de QrX16 ≥ 50 % pour garantir l’escorte.", check: () => Boolean(state.robot.available) && state.robot.batteryPercent >= 50, okText: "QrX16 prêt", warnText: "QrX16 limité" },
-      { id: "ch2019_watch", suit: "♠", name: "Veille CH2019", rarity: "Rare", rule: "En cas d’alerte serpent, garde tes distances et préviens l’équipe.", check: () => !String(state.campSystems.ch2019).toLowerCase().includes("alerte"), okText: "Secteur calme", warnText: "Alerte active" },
-      { id: "solar_margin", suit: "♦", name: "Marge Solaire", rarity: "Commune", rule: "Économise la radio si l’énergie du camp passe sous 25 %.", check: () => state.campSystems.energyPercent >= 25, okText: "Énergie OK", warnText: "Énergie basse" },
-      { id: "boil_three", suit: "♥", name: "Règle des 3 Minutes", rarity: "Rare", rule: "Eau trouble : préfiltrer puis bouillir 1 à 3 min (aucun filtre improvisé n’est sûr à 100 %).", check: () => state.eau_restante / Math.max(0.5, state.consommation_par_jour) >= 0.8, okText: "Autonomie saine", warnText: "Autonomie courte" },
-      { id: "storm_ridge", suit: "♠", name: "Crête Interdite", rarity: "Rare", rule: "Vent ≥ 55 km/h ou orage : quitte les crêtes et évite les ravines.", check: () => currentEnvironment().wind < 55 && ![95, 96, 99].includes(currentEnvironment().weatherCode), okText: "Météo calme", warnText: "Vent/Orage" },
-      { id: "sos_protocol", suit: "♣", name: "Filet SOS", rarity: "Commune", rule: "Configure au moins un contact ou QG prioritaire avant le départ.", check: () => (state.sos.contacts || []).length > 0, okText: "Contact prêt", warnText: "Aucun contact SOS" },
-      { id: "prep_flush", suit: "♦", name: "Quinte Flush Départ", rarity: "As du Désert", rule: "11/11 points validés dans Préparer la mission réduit drastiquement les imprévus.", check: () => buildPreparationItems().every((item) => item.ready), okText: "11/11 validés", warnText: "Checklist incomplète" },
-      { id: "vigilance_ace", suit: "♠", name: "As de Vigilance", rarity: "As du Désert", rule: "Réponds vite aux vérifications de présence pour garder le mode EXPERT.", check: () => state.vigilance.score >= 75, okText: "Vigilance ≥ 75", warnText: "Vigilance en baisse" },
-      { id: "track_memory", suit: "♣", name: "Mémoire de Piste", rarity: "Rare", rule: "Pose des repères Eau / Danger sur la carte pour sécuriser le retour.", check: () => (state.markers || []).length > 0, okText: "Repères posés", warnText: "0 repère posé" }
+      { id: "water_ration", icon: "i-suit-heart", suitName: "Cœur", name: "I · La Ration Isotherme", rarity: "Commune", rule: "Fractionne tes prises : 250 ml toutes les 45 min sous forte chaleur.", check: () => state.eau_restante >= 1.5, okText: "Réserve >= 1,5 L", warnText: "Réserve sous 1,5 L" },
+      { id: "shade_rule", icon: "i-suit-spade", suitName: "Pique", name: "II · L’Ombre Thermique", rarity: "Commune", rule: "À 42 °C ou plus, chaque pause à l’ombre divise le stress thermique.", check: () => currentEnvironment().temperature < 42, okText: "Sous 42 °C", warnText: "Chaleur >= 42 °C" },
+      { id: "camp_beacon", icon: "i-suit-club", suitName: "Trèfle", name: "III · La Balise d’Ancrage", rarity: "Commune", rule: "Enregistre le point de camp avant toute sortie pour activer le relèvement.", check: () => Boolean(state.camp), okText: "Camp enregistré", warnText: "Camp non défini" },
+      { id: "qrx16_relay", icon: "i-suit-diamond", suitName: "Carreau", name: "IV · Le Relais QrX16", rarity: "Rare", rule: "Maintiens la batterie simulée de QrX16 >= 50 % pour garantir l’escorte.", check: () => Boolean(state.robot.available) && state.robot.batteryPercent >= 50, okText: "QrX16 prêt", warnText: "QrX16 limité" },
+      { id: "ch2019_watch", icon: "i-suit-spade", suitName: "Pique", name: "V · La Veille CH2019", rarity: "Rare", rule: "En cas d’alerte serpent, garde tes distances et préviens l’équipe.", check: () => !String(state.campSystems.ch2019).toLowerCase().includes("alerte"), okText: "Secteur calme", warnText: "Alerte active" },
+      { id: "solar_margin", icon: "i-suit-diamond", suitName: "Carreau", name: "VI · La Marge Solaire", rarity: "Commune", rule: "Économise la radio si l’énergie du camp passe sous 25 %.", check: () => state.campSystems.energyPercent >= 25, okText: "Énergie OK", warnText: "Énergie basse" },
+      { id: "boil_three", icon: "i-suit-heart", suitName: "Cœur", name: "VII · La Règle des 3 Minutes", rarity: "Rare", rule: "Eau trouble : préfiltrer puis bouillir 1 à 3 min (aucun filtre improvisé n’est sûr à 100 %).", check: () => state.eau_restante / Math.max(0.5, state.consommation_par_jour) >= 0.8, okText: "Autonomie saine", warnText: "Autonomie courte" },
+      { id: "storm_ridge", icon: "i-suit-spade", suitName: "Pique", name: "VIII · La Crête Interdite", rarity: "Rare", rule: "Vent >= 55 km/h ou orage : quitte les crêtes et évite les ravines.", check: () => currentEnvironment().wind < 55 && ![95, 96, 99].includes(currentEnvironment().weatherCode), okText: "Météo calme", warnText: "Vent / Orage" },
+      { id: "sos_protocol", icon: "i-suit-club", suitName: "Trèfle", name: "IX · Le Filet SOS", rarity: "Commune", rule: "Configure au moins un contact ou QG prioritaire avant le départ.", check: () => (state.sos.contacts || []).length > 0, okText: "Contact prêt", warnText: "Aucun contact SOS" },
+      { id: "prep_flush", icon: "i-suit-diamond", suitName: "Carreau", name: "X · La Quinte du Départ", rarity: "As du Désert", rule: "11/11 points validés dans Préparer la mission réduit drastiquement les imprévus.", check: () => buildPreparationItems().every((item) => item.ready), okText: "11/11 validés", warnText: "Checklist incomplète" },
+      { id: "vigilance_ace", icon: "i-suit-spade", suitName: "Pique", name: "XI · L’As de Vigilance", rarity: "As du Désert", rule: "Réponds vite aux vérifications de présence pour garder le mode EXPERT.", check: () => state.vigilance.score >= 75, okText: "Vigilance >= 75", warnText: "Vigilance en baisse" },
+      { id: "track_memory", icon: "i-suit-club", suitName: "Trèfle", name: "XII · La Mémoire de Piste", rarity: "Rare", rule: "Pose des repères Eau / Danger sur la carte pour sécuriser le retour.", check: () => (state.markers || []).length > 0, okText: "Repères posés", warnText: "0 repère posé" }
     ];
 
     let casinoAudioCtx = null;
     let casinoStake = 10;
+    let casinoStakeMode = "fixed";
     let casinoBetZone = "safe";
     let casinoActiveSubtab = "bluff";
     let casinoCurrentHand = null;
@@ -4603,6 +4725,7 @@
     let casinoRouletteSpinning = false;
     let casinoLastRouletteHit = null;
     let casinoRemoteCoachAvailable = true;
+    let tarotFlipped = [false, false, false];
     let brandEasterClicks = 0;
     let brandEasterTimer = 0;
 
@@ -4644,6 +4767,19 @@
       return "Apprenti Pisteur";
     }
 
+    function computeKellyStake(probPercent, bankroll, payoffB = 1.25) {
+      const p = clamp(Number(probPercent) / 100, 0.05, 0.95);
+      const b = Math.max(0.25, Number(payoffB) || 1.25);
+      const rawF = (p * b - (1 - p)) / b;
+      const fraction = clamp(rawF, 0, 0.45);
+      const tokens = Math.max(10, Math.round(Math.max(30, bankroll) * fraction));
+      return {
+        fractionPercent: Math.round(fraction * 100),
+        tokens: Math.min(Math.max(10, bankroll), tokens),
+        positiveEv: rawF > 0
+      };
+    }
+
     function awardCasinoChips(amount, reason) {
       if (!state.casino || !Number.isFinite(amount) || amount <= 0) return;
       state.casino.chips = Math.max(0, Math.round((state.casino.chips || 0) + amount));
@@ -4658,7 +4794,7 @@
       if (!state.casino) return;
       playCasinoSound("jackpot");
       if (state.casino.jackpot777Claimed) {
-        notify("♠ Triple 7 ! Jackpot déjà encaissé sur cet appareil.");
+        notify("Triple 7 : Jackpot déjà encaissé sur cet appareil.");
         return;
       }
       state.casino.jackpot777Claimed = true;
@@ -4667,7 +4803,7 @@
       saveState();
       updateDashboard();
       renderCasino();
-      notify("🎰 JACKPOT 777 DE SURVIE ! +77 jetons crédités (0 € réel).");
+      notify("JACKPOT 777 DE SURVIE · +77 jetons crédités (0 € réel).");
     }
 
     function computeSurvivalOdds() {
@@ -4722,19 +4858,19 @@
     function buildSituationCards(env, odds, hidden) {
       return [
         {
-          suit: "♠", isRed: false, title: "Météo & Chaleur",
+          icon: "i-suit-spade", isRed: false, title: "Météo & Chaleur",
           tone: env.temperature >= 42 || env.wind >= 55 ? "is-danger" : env.temperature >= 36 ? "is-warn" : "is-safe",
           value: Math.round(env.temperature) + " °C · Vent " + Math.round(env.wind) + " km/h",
           detail: env.condition + " · Humidité " + Math.round(env.humidity) + " %"
         },
         {
-          suit: "♥", isRed: true, title: "Eau & Hydratation",
+          icon: "i-suit-heart", isRed: true, title: "Eau & Hydratation",
           tone: env.waterPercent < 25 ? "is-danger" : env.waterPercent < 50 ? "is-warn" : "is-safe",
           value: formatNumber(state.eau_restante, 2) + " L restants",
           detail: "Hydratation " + Math.round(env.hydration) + " % · FC " + Math.round(env.heart) + " bpm"
         },
         {
-          suit: "♦", isRed: true, title: "Camp & QrX16",
+          icon: "i-suit-diamond", isRed: true, title: "Camp & QrX16",
           tone: env.energy < 20 || !state.robot.available ? "is-danger" : !state.camp ? "is-warn" : "is-safe",
           value: "Énergie " + env.energy + " % · Robot " + Math.round(state.robot.batteryPercent) + " %",
           detail: (state.camp ? "Camp ancré" : "Camp non défini") + " · Cote " + odds.safe + " %"
@@ -4763,27 +4899,27 @@
       if (isBluff) {
         const bluffTraps = [
           {
-            suit: "♠", isRed: false, title: "Alerte CH2019 cachée", tone: "is-danger",
+            icon: "i-suit-spade", isRed: false, title: "Alerte CH2019 cachée", tone: "is-danger",
             value: "Vipère / Risque secteur Nord",
             detail: "Le croupier minimisait le danger réel du secteur.",
             prob: clamp(baseSafe - 36, 12, 42),
-            speech: "« La voie Nord est calme selon mes capteurs, tu peux avancer 4 km sans ralentir. Je mise " + casinoStake + " jetons ! »",
+            speech: "« La voie Nord est calme selon mes capteurs, tu peux avancer 4 km sans ralentir. »",
             habit: { label: "Journaliser la vigilance serpent", fn: () => { setIotScenario("snake"); } }
           },
           {
-            suit: "♥", isRed: true, title: "Mirage Hydrique (+46 °C)", tone: "is-danger",
+            icon: "i-suit-heart", isRed: true, title: "Mirage Hydrique (+46 °C)", tone: "is-danger",
             value: "Évaporation ×1,8 estimée",
             detail: "La réserve d’eau ne couvre pas l’effort annoncé.",
             prob: clamp(baseSafe - 34, 15, 44),
-            speech: "« À ce rythme, ta gourde suffit largement jusqu’au soir. Suis ma mise les yeux fermés ! »",
+            speech: "« À ce rythme, ta gourde suffit largement jusqu’au soir. Suis ma mise sans hésiter. »",
             habit: { label: "Enregistrer 250 ml d’eau maintenant", fn: () => { consumeWater(0.25); } }
           },
           {
-            suit: "♣", isRed: false, title: "Opportunité · Abri & Ombre", tone: "is-safe",
-            value: "Couloir abrité + vent frais",
+            icon: "i-suit-club", isRed: false, title: "Opportunité · Couloir abrité", tone: "is-safe",
+            value: "Ombre continue + vent frais",
             detail: "Le croupier bluffait la panique pour te faire renoncer à tort.",
             prob: clamp(baseSafe + 18, 66, 92),
-            speech: "« Conditions impossibles aujourd’hui ! Couche-toi tout de suite ou tu perds tes jetons… »",
+            speech: "« Conditions impossibles aujourd’hui. Sécurise tout de suite ou tu perds ta mise. »",
             habit: { label: "Consigner le point de contrôle", fn: () => { journalEvent("action", "Opportunité de progression sûre vérifiée avec le Croupier IA."); } }
           }
         ];
@@ -4796,25 +4932,28 @@
         const safeTruth = baseSafe >= 58;
         if (safeTruth) {
           hiddenCard = {
-            suit: "♦", isRed: true, title: "Télémétrie Confirmée", tone: "is-safe",
+            icon: "i-suit-diamond", isRed: true, title: "Télémétrie Confirmée", tone: "is-safe",
             value: "Marge réelle " + baseSafe + " %",
             detail: "Aucune anomalie dissimulée : l’état Namib soutient la sortie.",
             prob: baseSafe
           };
-          claim = "« Tes indicateurs sont cohérents (cote " + baseSafe + " %). Une progression prudente est jouable. »";
+          claim = "« Tes indicateurs sont cohérents (cote " + baseSafe + " %). Une progression calibrée au critère de Kelly est jouable. »";
           habit = { label: "Valider un contrôle de préparation", fn: () => { navigateToPage("preparation"); } };
         } else {
           hiddenCard = {
-            suit: "♠", isRed: false, title: "Surcharge Critique Réelle", tone: "is-danger",
+            icon: "i-suit-spade", isRed: false, title: "Surcharge Critique Réelle", tone: "is-danger",
             value: "Risque combiné " + (100 - baseSafe) + " %",
             detail: "Chaleur, eau ou énergie imposent réellement la prudence.",
             prob: baseSafe
           };
-          claim = "« Les chiffres sont rouges (" + baseSafe + " % de réussite). La prudence impose de sécuriser avant de partir. »";
+          claim = "« Les chiffres sont rouges (" + baseSafe + " % de réussite). La théorie des jeux impose de sécuriser. »";
           habit = { label: "Boire 250 ml ou définir le camp", fn: () => { if (state.eau_restante >= 0.25) consumeWater(0.25); else navigateToPage("compass"); } };
         }
         trueProb = baseSafe;
       }
+
+      const kelly = computeKellyStake(odds.safe, state.casino.chips || 120);
+      if (casinoStakeMode === "kelly") casinoStake = kelly.tokens;
 
       casinoCurrentHand = {
         number: (p.handsPlayed || 0) + 1,
@@ -4823,7 +4962,8 @@
         resolved: false,
         cards: buildSituationCards(env, odds, hiddenCard),
         claim,
-        habit
+        habit,
+        visibleKelly: kelly
       };
       renderBluffTable();
       if ($("page-casino") && !$("page-casino").hidden) {
@@ -4864,6 +5004,19 @@
       $("casinoHandNumber").textContent = "Main #" + casinoCurrentHand.number + " · Croupier QrX16";
       $("croupierPersonality").textContent = aiPersonalityLabel();
       $("croupierSpeech").textContent = casinoCurrentHand.claim;
+      const kelly = computeKellyStake(computeSurvivalOdds().safe, state.casino.chips || 120);
+      if (casinoStakeMode === "kelly") casinoStake = kelly.tokens;
+      $("casinoKellyHint").textContent = kelly.positiveEv
+        ? "fraction optimale " + kelly.fractionPercent + " % -> " + kelly.tokens + " jetons"
+        : "espérance négative -> 10 jetons min. ou sécuriser";
+      $("casinoKellyStakeBtn").textContent = "Kelly · " + kelly.tokens + " jetons";
+      document.querySelectorAll("[data-stake]").forEach((btn) => {
+        const isActive = casinoStakeMode === "kelly"
+          ? btn.dataset.stake === "kelly"
+          : Number(btn.dataset.stake) === casinoStake;
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+
       const spread = $("casinoHandCards");
       spread.replaceChildren();
       casinoCurrentHand.cards.forEach((card, idx) => {
@@ -4876,15 +5029,25 @@
         front.className = "tactical-face " + (card.tone || "");
         const top = document.createElement("div");
         top.className = "card-suit-top";
-        const s1 = document.createElement("span"); s1.className = card.isRed ? "suit-red" : "suit-dark"; s1.textContent = card.suit;
+        const s1 = createIcon(card.icon || "i-suit-spade", "icon icon-solid " + (card.isRed ? "suit-red" : "suit-dark"));
+        s1.style.width = "16px"; s1.style.height = "16px";
         const lbl = document.createElement("span"); lbl.textContent = card.title;
         top.append(s1, lbl);
         const val = document.createElement("strong"); val.textContent = card.value;
         const det = document.createElement("small"); det.textContent = card.detail;
         front.append(top, val, det);
+
         const back = document.createElement("div");
         back.className = "tactical-face back";
-        back.innerHTML = "<div><div style='font-size:28px'>? ♠</div><small style='color:#f6dc82'>Carte cachée du Croupier</small></div>";
+        const backBox = document.createElement("div");
+        const backIcon = createIcon("i-suit-spade", "icon icon-solid");
+        backIcon.style.width = "30px"; backIcon.style.height = "30px"; backIcon.style.marginInline = "auto";
+        const backText = document.createElement("small");
+        backText.style.color = "#f6dc82"; backText.style.display = "block"; backText.style.marginTop = "6px";
+        backText.textContent = "Carte Mirage cachée";
+        backBox.append(backIcon, backText);
+        back.appendChild(backBox);
+
         inner.append(front, back);
         wrap.appendChild(inner);
         spread.appendChild(wrap);
@@ -4898,11 +5061,11 @@
 
     function resolveBluffAction(action) {
       if (!casinoCurrentHand || casinoCurrentHand.resolved) return;
-      const stake = Math.min(casinoStake, Math.max(10, state.casino.chips || 10));
       if ((state.casino.chips || 0) < 10) {
         state.casino.chips = 30;
         notify("Ration de secours : +30 jetons offerts pour continuer l’entraînement.");
       }
+      const stake = Math.min(casinoStake, Math.max(10, state.casino.chips || 10));
       casinoCurrentHand.resolved = true;
       playCasinoSound("flip");
       const p = state.casino.aiProfile;
@@ -4911,8 +5074,19 @@
       else if (action === "fold") p.folds += 1;
       else if (action === "bluff") p.bluffChallenges += 1;
 
+      const bankroll = Math.max(30, state.casino.chips || 120);
       const isSafe = casinoCurrentHand.trueProb >= 55;
       const isBluff = casinoCurrentHand.isBluff;
+      const trueKelly = action === "bluff"
+        ? computeKellyStake(isBluff ? 65 : 40, bankroll, 2.5)
+        : action === "fold"
+          ? computeKellyStake(isSafe ? 25 : 70, bankroll, 0.6)
+          : computeKellyStake(casinoCurrentHand.trueProb, bankroll, 1.25);
+      const wellCalibrated = action === "fold"
+        ? (stake <= Math.max(trueKelly.tokens, 25) * 1.35 || casinoStakeMode === "kelly")
+        : Math.abs(stake - trueKelly.tokens) <= Math.max(8, trueKelly.tokens * 0.35);
+      if (wellCalibrated) p.kellyCalibrated = (p.kellyCalibrated || 0) + 1;
+
       let delta = 0;
       let title = "";
       let body = "";
@@ -4922,13 +5096,13 @@
           delta = Math.round(stake * 2.5);
           p.bluffsCaught += 1;
           state.casino.streak += 1;
-          title = "🎯 Bluff démasqué ! +" + delta + " jetons";
-          body = "Bien vu ! La carte cachée contredisait l’annonce du Croupier QrX16.";
+          title = "Mirage démasqué : +" + delta + " jetons";
+          body = "Bien vu : la carte cachée contredisait l’annonce du Croupier QrX16.";
           playCasinoSound("win");
         } else {
           delta = -stake;
           state.casino.streak = 0;
-          title = "❌ Pas de bluff (" + delta + " jetons)";
+          title = "Pas de mirage : " + delta + " jetons";
           body = "Le Croupier IA disait vrai : la carte cachée confirmait les données du cockpit.";
           playCasinoSound("lose");
         }
@@ -4936,19 +5110,19 @@
         if (isSafe && !isBluff) {
           delta = stake;
           state.casino.streak += 1;
-          title = "✅ Engagement validé ! +" + delta + " jetons";
+          title = "Engagement validé : +" + delta + " jetons";
           body = "La télémétrie et la carte cachée soutenaient la progression.";
           playCasinoSound("win");
         } else if (isSafe && isBluff) {
           delta = Math.round(stake * 1.2);
           state.casino.streak += 1;
-          title = "✅ Bonne lecture malgré le bluff ! +" + delta + " jetons";
+          title = "Bonne lecture malgré le mirage : +" + delta + " jetons";
           body = "Le Croupier tentait de t’intimider, mais les vraies cotes étaient favorables.";
           playCasinoSound("win");
         } else {
           delta = -stake;
           state.casino.streak = 0;
-          title = "⚠️ Piège de terrain ! " + delta + " jetons";
+          title = "Piège de terrain : " + delta + " jetons";
           body = "Engager la sortie sous ces seuils augmente fortement le risque d’incident.";
           playCasinoSound("lose");
         }
@@ -4956,26 +5130,29 @@
         if (!isSafe) {
           delta = Math.round(stake * 0.6);
           state.casino.streak += 1;
-          title = "🛡️ Prudence payante ! +" + delta + " jetons";
-          body = "Se coucher face à un risque réel protège l’expédition avant tout.";
+          title = "Prudence payante : +" + delta + " jetons";
+          body = "Sécuriser face à un risque réel protège l’expédition avant tout.";
           playCasinoSound("win");
         } else {
           delta = -Math.round(stake * 0.25);
           state.casino.streak = 0;
-          title = "🛡️ Prudence excessive (" + delta + " jetons)";
+          title = "Prudence excessive : " + delta + " jetons";
           body = "Sécurité assurée, mais la situation permettait en réalité d’avancer.";
           playCasinoSound("chip");
         }
       }
 
-      state.casino.chips = Math.max(0, (state.casino.chips || 0) + delta);
+      const kellyBonus = wellCalibrated && delta > 0 ? 10 : 0;
+      state.casino.chips = Math.max(0, (state.casino.chips || 0) + delta + kellyBonus);
       state.casino.bestStreak = Math.max(state.casino.bestStreak || 0, state.casino.streak);
-      journalEvent("casino", "Table IA Main #" + casinoCurrentHand.number + " (" + action + ") : " + title + " · P(sûr)=" + casinoCurrentHand.trueProb + "%.");
+      journalEvent("casino", "Salon du Mirage Main #" + casinoCurrentHand.number + " (" + action + ") : " + title + " · P(sûr)=" + casinoCurrentHand.trueProb + "%.");
       saveState();
 
-      $("casinoDebriefTitle").textContent = title;
+      $("casinoDebriefTitle").textContent = title + (kellyBonus ? " (+10 bonus Kelly)" : "");
       $("casinoDebriefBody").textContent = body;
-      $("casinoDebriefMath").textContent = "Preuve mathématique : P(réussite réelle) = " + casinoCurrentHand.trueProb + " % · Profil IA détecté : " + aiPersonalityLabel() + ".";
+      $("casinoDebriefMath").textContent = "Preuve mathématique : P(réussite réelle) = " + casinoCurrentHand.trueProb + " % · Profil IA : " + aiPersonalityLabel() + ".";
+      const actionRatio = action === "bluff" ? "2.5:1" : action === "fold" ? "0.6:1" : "1.25:1";
+      $("casinoDebriefKelly").textContent = "Calibration de Kelly (" + actionRatio + ") : votre mise = " + stake + " jetons · optimum = " + trueKelly.tokens + " jetons (" + trueKelly.fractionPercent + " %)." + (action !== "fold" && stake > Math.max(trueKelly.tokens, 20) * 1.8 ? " Attention : sur-miser au-delà de 2x Kelly accélère la Ruine du Joueur." : "");
       const habitBtn = $("casinoApplyHabit");
       if (casinoCurrentHand.habit) {
         habitBtn.textContent = casinoCurrentHand.habit.label;
@@ -4997,11 +5174,11 @@
       const c2 = Math.max(2, odds.crit - c1);
       return [
         { zone: "safe", label: "Progression sûre", pct: s1, color: "#3f9c57", scenario: "normal" },
-        { zone: "warn", label: "Chaleur +42°C", pct: w1, color: "#e09f2d", scenario: "heat" },
-        { zone: "crit", label: "Coup de chaleur / Survie", pct: c1, color: "#c9463d", scenario: "fatigue" },
+        { zone: "warn", label: "Chaleur +42 °C", pct: w1, color: "#e09f2d", scenario: "heat" },
+        { zone: "crit", label: "Coup de chaleur", pct: c1, color: "#c9463d", scenario: "fatigue" },
         { zone: "safe", label: "Source / Camp clair", pct: s2, color: "#2d7f4b", scenario: "normal" },
         { zone: "warn", label: "Déshydratation", pct: w2, color: "#c8861e", scenario: "dehydration" },
-        { zone: "crit", label: "Orage / Alerte CH2019", pct: c2, color: "#a6332c", scenario: "storm" }
+        { zone: "crit", label: "Orage / CH2019", pct: c2, color: "#a6332c", scenario: "storm" }
       ];
     }
 
@@ -5098,7 +5275,7 @@
         saveState();
         renderCasinoHud();
         updateDashboard();
-        $("rouletteResultTitle").textContent = (won ? "🎯 Prédiction exacte (+" + payout + " 🪙) · " : "Tirage : ") + hit.label;
+        $("rouletteResultTitle").textContent = (won ? "Prédiction exacte (+" + payout + " jetons) · " : "Tirage : ") + hit.label;
         $("rouletteResultBody").textContent = "Secteur tombé : " + hit.label + " (" + hit.pct + " % de la roue). Levier IA : " + odds.topLever;
         $("rouletteActionRow").hidden = hit.scenario === "normal";
         journalEvent("casino", "Roue de l’Aléa : " + hit.label + (won ? " · prédit juste (+" + payout + " jetons)." : "."));
@@ -5118,23 +5295,82 @@
       window.requestAnimationFrame(frame);
     }
 
+    function drawMonteCarloTrajectories(paths) {
+      const wrap = $("monteCarloCanvasWrap");
+      const canvas = $("monteCarloCanvas");
+      if (!canvas || !wrap) return;
+      wrap.hidden = false;
+      const w = canvas.width, h = canvas.height;
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, w, h);
+
+      const padL = 34, padR = 12, padT = 12, padB = 22;
+      const plotW = w - padL - padR, plotH = h - padT - padB;
+      const ruinY = padT + plotH * 0.86;
+
+      ctx.strokeStyle = "rgba(201, 70, 61, 0.75)";
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath(); ctx.moveTo(padL, ruinY); ctx.lineTo(w - padR, ruinY); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = "#ff9b93";
+      ctx.font = "bold 10px system-ui";
+      ctx.fillText("RUINE (0)", 4, ruinY + 3);
+
+      paths.slice(0, 25).forEach((path) => {
+        const ruined = path[path.length - 1] <= 14;
+        ctx.strokeStyle = ruined ? "rgba(225, 86, 75, 0.48)" : "rgba(116, 214, 134, 0.42)";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        path.forEach((val, stepIdx) => {
+          const x = padL + (stepIdx / (path.length - 1)) * plotW;
+          const y = padT + (1 - clamp(val / 115, 0, 1)) * (ruinY - padT);
+          if (stepIdx === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+      });
+
+      ctx.fillStyle = "#cde1d3";
+      ctx.font = "10px system-ui";
+      for (let s = 0; s <= 5; s++) {
+        const x = padL + (s / 5) * plotW;
+        ctx.fillText("E" + s, x - 6, h - 6);
+      }
+    }
+
     function runMonteCarlo() {
       const odds = computeSurvivalOdds();
-      let safeN = 0, warnN = 0, critN = 0;
+      let safeN = 0, warnN = 0, critN = 0, ruinedCount = 0;
+      const paths = [];
+      const startLevel = clamp(Math.round(odds.safe * 0.95 + 10), 25, 100);
+
       for (let i = 0; i < 100; i++) {
-        const r = Math.random() * 100;
-        if (r < odds.safe) safeN += 1;
-        else if (r < odds.safe + odds.warn) warnN += 1;
-        else critN += 1;
+        let level = startLevel;
+        const path = [level];
+        let hitRuin = false;
+        for (let step = 0; step < 5; step++) {
+          const r = Math.random() * 100;
+          if (r < odds.safe) level = Math.min(110, level + 4);
+          else if (r < odds.safe + odds.warn) level = Math.max(0, level - 16);
+          else level = Math.max(0, level - 34);
+          if (level <= 14) hitRuin = true;
+          path.push(level);
+        }
+        if (hitRuin) { ruinedCount += 1; critN += 1; }
+        else if (level < 60) warnN += 1;
+        else safeN += 1;
+        paths.push(path);
       }
+
       playCasinoSound("dice");
+      drawMonteCarloTrajectories(paths);
       const box = $("monteCarloBars");
       box.hidden = false;
       box.replaceChildren();
       [
-        { label: "Sûres", count: safeN, color: "#3f9c57" },
-        { label: "Aléas", count: warnN, color: "#e09f2d" },
-        { label: "Critiques", count: critN, color: "#c9463d" }
+        { label: "Arrivées sûres", count: safeN, color: "#3f9c57" },
+        { label: "Sous tension", count: warnN, color: "#e09f2d" },
+        { label: "Ruine du Joueur", count: critN, color: "#c9463d" }
       ].forEach((row) => {
         const item = document.createElement("div"); item.className = "mc-row";
         const name = document.createElement("span"); name.textContent = row.label;
@@ -5145,56 +5381,120 @@
         item.append(name, track, val);
         box.appendChild(item);
       });
-      $("rouletteResultTitle").textContent = "Simulation Monte-Carlo · 100 expéditions";
-      $("rouletteResultBody").textContent = "Résultat sur 100 tirages : " + safeN + " sûres, " + warnN + " aléas, " + critN + " critiques. Conseil IA prioritaire : " + odds.topLever;
+      $("rouletteResultTitle").textContent = "Ruine du Joueur · 100 trajectoires (5 étapes)";
+      $("rouletteResultBody").textContent = ruinedCount + " % de risque de Ruine sur 5 étapes (" + safeN + " arrivées saines). Levier IA : " + odds.topLever;
     }
 
     function buildAdaptiveMysteryCard() {
       const env = currentEnvironment();
       const odds = computeSurvivalOdds();
+      const strongCard = CASINO_TCG_CARDS.find((c) => c.check()) || CASINO_TCG_CARDS[0];
       if (!state.camp) {
         return {
-          focus: "Point de camp manquant",
-          prompt: "Tu pars sans point de camp enregistré. Quelle action donne immédiatement +9 % de cote de sortie et active le relèvement boussole ?",
+          focus: "Angle Mort · Camp non ancré",
+          strength: strongCard,
+          weakness: CASINO_TCG_CARDS[2],
+          prompt: "Épreuve du Croupier : Tu pars sans point de camp enregistré. Quelle action donne immédiatement +9 % de cote de sortie et active le relèvement boussole ?",
           choices: [
-            { label: "Enregistrer le camp avant de partir", ok: true, msg: "Exact ! Sans camp ancré, la boussole ne peut pas tracer de relèvement retour." },
-            { label: "Compter uniquement sur la chance météo", ok: false, msg: "Risqué : l’orientation en milieu isolé exige un point de départ ancré." }
+            { label: "Enregistrer le camp avant de partir", ok: true, msg: "Exact : sans camp ancré, la boussole ne peut pas tracer de relèvement retour." },
+            { label: "Compter uniquement sur la météo", ok: false, msg: "Risqué : l’orientation en milieu isolé exige un point de départ ancré." }
           ]
         };
       }
       if (odds.waterRatio < 0.85 || env.waterPercent < 35) {
         return {
-          focus: "Autonomie en eau critique",
-          prompt: "Ta réserve actuelle (" + formatNumber(state.eau_restante, 2) + " L) est courte pour " + state.expedition.days + " j. Quel réflexe prioriser ?",
+          focus: "Angle Mort · Autonomie hydrique courte",
+          strength: strongCard,
+          weakness: CASINO_TCG_CARDS[0],
+          prompt: "Épreuve du Croupier : Ta réserve actuelle (" + formatNumber(state.eau_restante, 2) + " L) est courte pour " + state.expedition.days + " j. Quel réflexe prioriser ?",
           choices: [
-            { label: "Fractionner en petites prises, chercher l’ombre et réduire la durée", ok: true, msg: "Exact ! Limiter l’effort thermique réduit directement les pertes hydriques." },
+            { label: "Fractionner en petites prises, chercher l’ombre et réduire la durée", ok: true, msg: "Exact : limiter l’effort thermique réduit directement les pertes hydriques." },
             { label: "Boire d’un coup toute la gourde restante", ok: false, msg: "Non : le rationnement régulier combiné à la baisse d’effort préserve mieux l’endurance." }
           ]
         };
       }
       if (env.temperature >= 40) {
         return {
-          focus: "Surchauffe (" + Math.round(env.temperature) + " °C)",
-          prompt: "Sous " + Math.round(env.temperature) + " °C, un membre de l’équipe devient confus avec peau très chaude. Quel geste est vital ?",
+          focus: "Angle Mort · Surchauffe (" + Math.round(env.temperature) + " °C)",
+          strength: strongCard,
+          weakness: CASINO_TCG_CARDS[1],
+          prompt: "Épreuve du Croupier : Sous " + Math.round(env.temperature) + " °C, un membre devient confus avec peau très chaude. Quel geste est vital ?",
           choices: [
-            { label: "Mettre à l’ombre, refroidir vite (eau + air) et appeler les secours sans forcer à boire", ok: true, msg: "Exact ! En cas de confusion, ne jamais forcer l’ingestion ; refroidir et alerter les secours." },
+            { label: "Mettre à l’ombre, refroidir vite (eau + air) et alerter sans forcer à boire", ok: true, msg: "Exact : en cas de confusion, ne jamais forcer l’ingestion ; refroidir et alerter les secours." },
             { label: "Continuer à marcher lentement vers le camp", ok: false, msg: "Danger majeur : continuer l’effort aggrave le coup de chaleur." }
           ]
         };
       }
       return {
-        focus: "Préparation & Aléas",
-        prompt: "Si la station CH2019 signale une détection de serpent en secteur Nord, quelle est la seule règle sûre ?",
+        focus: "Angle Mort · Aléas imprévus",
+        strength: strongCard,
+        weakness: CASINO_TCG_CARDS[4],
+        prompt: "Épreuve du Croupier : Si la station CH2019 signale une détection de serpent en secteur Nord, quelle est la seule règle sûre ?",
         choices: [
-          { label: "Reculer calmement, laisser une voie de fuite et prévenir le camp", ok: true, msg: "Exact ! Ne jamais tenter de capturer ou photographier de près un animal venimeux." },
+          { label: "Reculer calmement, laisser une voie de fuite et prévenir le camp", ok: true, msg: "Exact : ne jamais tenter de capturer ou photographier de près un animal venimeux." },
           { label: "S’approcher pour identifier l’espèce en photo", ok: false, msg: "Dangereux : la majorité des morsures surviennent lors d’une approche." }
         ]
       };
     }
 
+    function renderTarotCross(mystery) {
+      const grid = $("tarotCrossGrid");
+      if (!grid) return;
+      grid.replaceChildren();
+      const slots = [
+        { role: "I · Atout Actuel", card: mystery.strength, tone: "is-safe", text: mystery.strength.okText },
+        { role: "II · Angle Mort IA", card: mystery.weakness, tone: "is-warn", text: mystery.weakness.warnText },
+        { role: "III · Épreuve du Croupier", card: { icon: "i-croupier", name: mystery.focus }, tone: "is-danger", text: "Résoudre le dilemme ci-dessous (+20 jetons)" }
+      ];
+      slots.forEach((slot, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "tarot-slot-btn";
+        btn.setAttribute("aria-label", slot.role + " : retourner la carte");
+        const wrap = document.createElement("div");
+        wrap.className = "tactical-card" + (tarotFlipped[idx] ? "" : " is-flipped");
+        const inner = document.createElement("div");
+        inner.className = "tactical-card-inner";
+        const front = document.createElement("div");
+        front.className = "tactical-face " + slot.tone;
+        const top = document.createElement("div");
+        top.className = "card-suit-top";
+        const ic = createIcon(slot.card.icon || "i-suit-spade", "icon icon-solid");
+        ic.style.width = "16px"; ic.style.height = "16px";
+        const rSpan = document.createElement("span"); rSpan.textContent = slot.role;
+        top.append(ic, rSpan);
+        const title = document.createElement("strong"); title.textContent = slot.card.name;
+        const desc = document.createElement("small"); desc.textContent = slot.text;
+        front.append(top, title, desc);
+
+        const back = document.createElement("div");
+        back.className = "tactical-face back";
+        const bWrap = document.createElement("div");
+        const bIcon = createIcon("i-cards", "icon");
+        bIcon.style.width = "26px"; bIcon.style.height = "26px"; bIcon.style.marginInline = "auto";
+        const bLabel = document.createElement("strong");
+        bLabel.style.display = "block"; bLabel.style.marginTop = "6px"; bLabel.style.color = "#f6dc82"; bLabel.style.fontSize = "12px";
+        bLabel.textContent = slot.role;
+        const bHint = document.createElement("small");
+        bHint.style.color = "#cde1d3"; bHint.textContent = "Toucher pour révéler";
+        bWrap.append(bIcon, bLabel, bHint);
+        back.appendChild(bWrap);
+
+        inner.append(front, back);
+        wrap.appendChild(inner);
+        btn.appendChild(wrap);
+        btn.addEventListener("click", () => {
+          tarotFlipped[idx] = !tarotFlipped[idx];
+          playCasinoSound("flip");
+          renderTarotCross(mystery);
+        });
+        grid.appendChild(btn);
+      });
+    }
+
     function renderTcgSection() {
       const unlocked = new Set(state.casino.unlockedCards || []);
-      $("tcgCollectionCount").textContent = unlocked.size + " / " + CASINO_TCG_CARDS.length + " cartes débloquées";
+      $("tcgCollectionCount").textContent = unlocked.size + " / " + CASINO_TCG_CARDS.length + " arcanes forgés";
       const grid = $("tcgDeckGrid");
       grid.replaceChildren();
       CASINO_TCG_CARDS.forEach((card) => {
@@ -5203,40 +5503,52 @@
         const box = document.createElement("article");
         box.className = "tcg-card" + (card.rarity !== "Commune" ? " is-rare" : "") + (!has ? " is-locked" : "");
         const head = document.createElement("div"); head.className = "tcg-card-head";
-        const title = document.createElement("span"); title.textContent = card.suit + " " + (has ? card.name : "Carte verrouillée");
+        const titleWrap = document.createElement("span"); titleWrap.className = "suit-pip";
+        const suitIc = createIcon(card.icon, "icon icon-solid"); suitIc.style.width = "14px"; suitIc.style.height = "14px";
+        const titleTxt = document.createElement("span"); titleTxt.textContent = has ? card.name : "Arcane verrouillé";
+        titleWrap.append(suitIc, titleTxt);
         const rar = document.createElement("span"); rar.className = "tcg-rarity"; rar.textContent = card.rarity;
-        head.append(title, rar);
+        head.append(titleWrap, rar);
         const body = document.createElement("p"); body.style.margin = "0"; body.style.fontSize = "12px";
-        body.textContent = has ? card.rule : "Débloque cette carte avec un Booster Tactique (30 jetons).";
+        body.textContent = has ? card.rule : "Forge cet arcane avec tes jetons de préparation (30 jetons).";
         const status = document.createElement("div");
         status.className = "tcg-status-tag" + (has && !ok ? " is-alert" : "");
-        status.textContent = has ? (ok ? "✅ ACTIF · " + card.okText : "⚠️ " + card.warnText) : "🔒 À tirer au Booster";
+        status.textContent = has ? (ok ? "ACTIF · " + card.okText : "À RENFORCER · " + card.warnText) : "VERROUILLÉ · 30 jetons";
         box.append(head, body, status);
         grid.appendChild(box);
       });
 
       const mystery = buildAdaptiveMysteryCard();
       $("mysteryCardFocus").textContent = mystery.focus;
+      renderTarotCross(mystery);
       $("mysteryCardPrompt").textContent = mystery.prompt;
       const choices = $("mysteryCardChoices");
       choices.replaceChildren();
       const answeredToday = state.casino.mysteryAnsweredDate === todayKey();
-      $("mysteryCardResult").textContent = answeredToday ? "✅ Défi adaptatif du jour déjà validé (+20 jetons reçus)." : "";
+      $("mysteryCardResult").textContent = answeredToday
+        ? "Épreuve du jour validée (+20 jetons reçus) · entraînement libre actif."
+        : "";
       mystery.choices.forEach((choice) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "secondary";
         btn.textContent = choice.label;
-        btn.disabled = answeredToday;
         btn.addEventListener("click", () => {
           if (choice.ok) {
+            const firstToday = state.casino.mysteryAnsweredDate !== todayKey();
             state.casino.mysteryAnsweredDate = todayKey();
-            awardCasinoChips(20, "Carte Mystère adaptative réussie");
-            $("mysteryCardResult").textContent = "✅ " + choice.msg;
-            renderTcgSection();
+            if (firstToday) {
+              awardCasinoChips(20, "Épreuve adaptative réussie");
+              renderTcgSection();
+              $("mysteryCardResult").textContent = "Validé (+20 jetons) : " + choice.msg;
+            } else {
+              playCasinoSound("win");
+              saveState();
+              $("mysteryCardResult").textContent = "Validé (entraînement libre) : " + choice.msg;
+            }
           } else {
             playCasinoSound("lose");
-            $("mysteryCardResult").textContent = "⚠️ " + choice.msg + " Réessaie l’autre option.";
+            $("mysteryCardResult").textContent = "Attention : " + choice.msg + " Réessaie l’autre option.";
           }
         });
         choices.appendChild(btn);
@@ -5246,18 +5558,20 @@
     function renderCasinoHud() {
       const c = state.casino;
       const avatar = CASINO_AVATARS.find((item) => item.id === c.avatarId) || CASINO_AVATARS[0];
-      $("casinoAvatarBadge").textContent = avatar.symbol;
+      $("casinoAvatarBadge").replaceChildren(createIcon(avatar.icon, "icon icon-solid"));
       $("casinoAvatarTitle").textContent = avatar.title;
       $("casinoRankLabel").textContent = "Rang · " + casinoRank(c.chips || 0);
       $("casinoChips").textContent = String(c.chips || 0);
       $("casinoStreak").textContent = String(c.streak || 0);
-      $("casinoSoundToggle").textContent = c.soundEnabled ? "🔊" : "🔇";
+      const useEl = document.createElementNS(SVG_NS, "use");
+      useEl.setAttribute("href", c.soundEnabled ? "#i-sound-on" : "#i-sound-off");
+      $("casinoSoundIcon").replaceChildren(useEl);
       $("casinoSoundToggle").setAttribute("aria-pressed", String(Boolean(c.soundEnabled)));
       const p = c.aiProfile;
       $("casinoStatHands").textContent = String(p.handsPlayed || 0);
       $("casinoStatBluffs").textContent = String(p.bluffsCaught || 0);
       $("casinoStatCaution").textContent = p.handsPlayed ? Math.round((p.folds / p.handsPlayed) * 100) + " %" : "0 %";
-      $("casinoStatAggro").textContent = p.handsPlayed ? Math.round(((p.calls + p.bluffChallenges) / p.handsPlayed) * 100) + " %" : "0 %";
+      $("casinoStatAggro").textContent = p.handsPlayed ? Math.round(((p.kellyCalibrated || 0) / p.handsPlayed) * 100) + " %" : "0 %";
 
       const picker = $("casinoAvatarPicker");
       picker.replaceChildren();
@@ -5266,7 +5580,10 @@
         btn.type = "button";
         btn.className = "avatar-option";
         btn.setAttribute("aria-pressed", String(item.id === c.avatarId));
-        btn.innerHTML = "<span>" + item.symbol + "</span><span>" + item.title.split(" · ")[0] + "</span>";
+        const ic = createIcon(item.icon, "icon icon-solid");
+        const lb = document.createElement("span");
+        lb.textContent = item.title.split(" · ")[0];
+        btn.append(ic, lb);
         btn.addEventListener("click", () => {
           state.casino.avatarId = item.id;
           playCasinoSound("chip");
@@ -5316,11 +5633,11 @@
         setIotScenario("reset");
       }
       journalEvent("casino", "Dés aléatoires lancés (" + d1 + " + " + d2 + " = " + sum + ") · scénario de terrain généré.");
-      notify("🎲 Dés : " + d1 + " + " + d2 + " — nouveau scénario terrain appliqué !");
+      notify("Dés : " + d1 + " + " + d2 + " — nouveau scénario terrain appliqué.");
       if (!$("page-casino").hidden) generateBluffHand(true);
     }
 
-    // Câblage des événements Casino IA
+    // Câblage des événements Salon du Mirage
     document.querySelectorAll("[data-casino-mode]").forEach((tab) => {
       tab.addEventListener("click", () => {
         casinoActiveSubtab = tab.dataset.casinoMode;
@@ -5333,7 +5650,13 @@
     });
     document.querySelectorAll("[data-stake]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        casinoStake = Number(btn.dataset.stake) || 10;
+        if (btn.dataset.stake === "kelly") {
+          casinoStakeMode = "kelly";
+          casinoStake = computeKellyStake(computeSurvivalOdds().safe, state.casino.chips || 120).tokens;
+        } else {
+          casinoStakeMode = "fixed";
+          casinoStake = Number(btn.dataset.stake) || 10;
+        }
         document.querySelectorAll("[data-stake]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
         playCasinoSound("chip");
       });
@@ -5370,14 +5693,19 @@
       else setDemoScenario(casinoLastRouletteHit.scenario);
       navigateToPage("cockpit");
     });
+    $("tarotRevealAllBtn").addEventListener("click", () => {
+      tarotFlipped = [true, true, true];
+      playCasinoSound("flip");
+      renderTarotCross(buildAdaptiveMysteryCard());
+    });
     $("drawBoosterBtn").addEventListener("click", () => {
       if ((state.casino.chips || 0) < 30) {
-        notify("Il faut 30 jetons pour ouvrir un Booster Tactique. Gagne des jetons au Duel IA ou dans l’app !");
+        notify("Il faut 30 jetons pour forger un Arcane. Gagne des jetons au Salon ou dans l’application.");
         return;
       }
       const locked = CASINO_TCG_CARDS.filter((c) => !(state.casino.unlockedCards || []).includes(c.id));
       if (!locked.length) {
-        notify("♠ Toutes les cartes tactiques (12/12) sont déjà débloquées !");
+        notify("Tous les arcanes tactiques (12/12) sont déjà forgés.");
         return;
       }
       state.casino.chips -= 30;
@@ -5388,16 +5716,16 @@
       renderTcgSection();
       renderCasinoHud();
       updateDashboard();
-      journalEvent("casino", "Carte tactique débloquée : " + drawn.suit + " " + drawn.name + ".");
-      notify("🃏 Nouvelle carte débloquée : " + drawn.suit + " " + drawn.name + " !");
+      journalEvent("casino", "Arcane tactique forgé : " + drawn.name + ".");
+      notify("Nouvel arcane forgé : " + drawn.name + ".");
     });
     $("dailyChipsBtn").addEventListener("click", () => {
       if (state.casino.lastDailyAt === todayKey()) {
-        notify("Bonus terrain quotidien déjà récupéré aujourd’hui.");
+        notify("Ration quotidienne déjà récupérée aujourd’hui.");
         return;
       }
       state.casino.lastDailyAt = todayKey();
-      awardCasinoChips(25, "Bonus terrain quotidien");
+      awardCasinoChips(25, "Ration quotidienne de préparation");
       renderCasinoHud();
     });
     $("cockpitRollDice").addEventListener("click", rollRandomScenarioDice);
@@ -5407,7 +5735,7 @@
       brandEasterTimer = window.setTimeout(() => { brandEasterClicks = 0; }, 2500);
       if (brandEasterClicks >= 7) {
         brandEasterClicks = 0;
-        triggerJackpot777("boussole ×7");
+        triggerJackpot777("boussole x7");
       }
     });
 

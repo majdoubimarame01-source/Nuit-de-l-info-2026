@@ -122,7 +122,11 @@ try {
   const toolNames = tools.tools.map((tool) => tool.name);
   const expectedTools = ["consulter_cotes_et_jetons", "consulter_parcours_et_reperes", "consulter_tableau_de_bord", "proposer_scenario_de_vigilance"];
   assert.deepEqual(toolNames.sort(), expectedTools.sort());
-  console.log("PASS · MCP stdio handshake and all four registered tools");
+  const resources = await request("resources/list", {});
+  assert.ok(resources.resources.some((r) => r.uri === "namib://protocole/securite"));
+  const prompts = await request("prompts/list", {});
+  assert.ok(prompts.prompts.some((p) => p.name === "audit-expedition-namib"));
+  console.log("PASS · MCP stdio handshake, 4 tools, resources, and prompts");
 
   const noConsent = await request("tools/call", { name: "consulter_tableau_de_bord", arguments: {} });
   assert.equal(noConsent.isError, true, "Tools must reject reads when no Namib tab opted in");
@@ -188,6 +192,39 @@ try {
   const revoked = await request("tools/call", { name: "consulter_tableau_de_bord", arguments: {} });
   assert.equal(revoked.isError, true, "Disabling sharing must revoke the session");
   console.log("PASS · disabling sharing revokes later MCP reads");
+
+  // Streamable HTTP /mcp check on the running web server + Bearer auth check
+  const httpToolsRes = await fetch(`http://127.0.0.1:${port}/mcp`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 901, method: "tools/list", params: {} })
+  });
+  assert.equal(httpToolsRes.status, 200, "Streamable HTTP /mcp must respond 200 on tools/list");
+  const httpToolsText = await httpToolsRes.text();
+  assert.ok(httpToolsText.includes("consulter_tableau_de_bord"), "HTTP /mcp must list Namib tools");
+  console.log("PASS · Streamable HTTP /mcp transport serves tools/list");
+
+  const { createAppServer } = await import("../server.mjs");
+  const authServer = createAppServer({ mcpToken: "qa-secret-token" });
+  await new Promise((resolve) => authServer.listen(0, "127.0.0.1", resolve));
+  try {
+    const authPort = authServer.address().port;
+    const unauth = await fetch(`http://127.0.0.1:${authPort}/mcp`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 902, method: "tools/list", params: {} })
+    });
+    assert.equal(unauth.status, 401, "Bearer-protected /mcp must reject missing token with 401");
+    const authed = await fetch(`http://127.0.0.1:${authPort}/mcp`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream", Authorization: "Bearer qa-secret-token" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 903, method: "tools/list", params: {} })
+    });
+    assert.equal(authed.status, 200, "Bearer-protected /mcp must accept valid Bearer token");
+    console.log("PASS · Streamable HTTP /mcp enforces Bearer token authentication");
+  } finally {
+    await new Promise((resolve) => authServer.close(resolve));
+  }
 } finally {
   child.stdin.end();
   if (child.exitCode === null && child.signalCode === null) {
