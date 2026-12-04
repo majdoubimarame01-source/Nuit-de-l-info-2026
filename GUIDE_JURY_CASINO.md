@@ -3,23 +3,23 @@
 ## 1. Où trouver la fonctionnalité et comment l’utiliser
 La fonctionnalité **Le Salon du Mirage** est intégrée au cœur de **Namib — Compagnon de terrain** :
 - **Sur l’écran d’accueil (État terrain)** : la carte **Cote de sortie IA** affiche la probabilité estimée en direct et la carte **Salon du Mirage** affiche vos jetons virtuels et votre rang (clic direct pour ouvrir le salon).
-- **Dans le Cockpit** : le panneau **Cote de sortie & Critère de Kelly** visualise la répartition bayésienne *Sûr / Aléa / Critique* en temps réel, propose le levier d’action prioritaire, un bouton d’accès au salon et le bouton **Dés aléatoires**.
-- **Dans Plus → Salon du Mirage · IA** : accès complet aux trois ateliers sur tapis vert (*Bluff du Mirage · Kelly*, *Roue & Ruine*, *Arcanes IA*).
+- **Dans le Cockpit** : le panneau **Cote de sortie & Kelly** visualise la répartition bayésienne *Sûr / Aléa / Critique* en temps réel, propose l’accès direct au salon et le bouton **Dés aléatoires**.
+- **Dans Plus → Salon du Mirage · IA** : accès complet aux trois ateliers sur tapis vert (*Bluff & Kelly*, *Roue & Ruine*, *Arcanes IA*).
 - **Dans Préparer la mission** : chaque point validé fait progresser la cote, un bouton renvoie vers la Roulette IA, et atteindre `11/11` déclenche le bonus **Quinte Flush Royale (+50 jetons)**.
 - **Aucune somme d’argent réel** : uniquement des **jetons virtuels de préparation** gagnés par les bons réflexes dans l’application (suivi d’eau, repères GPS, check-in de vigilance, entraide communauté, épreuves).
 
 ---
 
 ## 2. Mécaniques Casino détournées & Originalité (Théorie des Jeux & Probabilités)
-1. **Le Bluff du Mirage & Critère de Kelly (`Bluff du Mirage · Kelly`)** :
+1. **Le Bluff du Mirage & Critère de Kelly (`Bluff & Kelly`)** :
    - 3 cartes face visible affichent la télémétrie réelle de Namib (météo/chaleur, réserve d’eau/hydratation, énergie du camp/QrX16) et 1 **Carte Mirage** face cachée du Croupier contient un aléa ou une opportunité.
-   - Le joueur calibre sa mise (y compris via le bouton dynamique **Mise Kelly IA** calculant la fraction optimale anti-ruine $f^* = \frac{p \cdot b - (1 - p)}{b}$) puis choisit **Engager (Suivre)**, **Contester le Mirage** ou **Sécuriser (Prudence)**.
+   - Le joueur calibre sa mise (y compris via le bouton dynamique **Mise Kelly** calculant la fraction optimale anti-ruine $f^* = \frac{p \cdot b - (1 - p)}{b}$ adaptée au ratio de gain de l’action : `1.25:1` pour *Engager*, `2.5:1` pour *Contester le Mirage*) puis choisit **Engager**, **Contester le Mirage** ou **Sécuriser**.
    - Au débriefing, l’IA compare la mise du joueur à l’optimum théorique de Kelly et attribue un **bonus de précision (+10 jetons)** lorsque le risque est bien calibré, tout en expliquant le risque de *Ruine du Joueur* en cas de sur-engagement.
 2. **Roue de l’Aléa & Courbe de la Ruine du Joueur (`Roue & Ruine`)** :
    - La taille des secteurs de la roue (dessinée sur `<canvas>`) évolue dynamiquement selon vos vrais paramètres Namib (eau, température, vent, checklist, camp).
    - Le simulateur **Monte-Carlo (100 trajectoires sur 5 étapes)** trace sur un second `<canvas>` 25 trajectoires de réserve face à la ligne rouge de **Ruine du Joueur (réserve à 0)** pour visualiser concrètement l’impact de la préparation.
 3. **Tirage en Croix IA & Grimoire des 12 Arcanes (`Arcanes IA`)** :
-   - L’IA compose un **Tirage en Croix en 3 cartes retournables en 3D** reflétant votre état réel : *I · Atout Actuel*, *II · Angle Mort IA* et *III · Épreuve du Croupier* adaptée à votre faille prioritaire.
+   - L’IA compose un **Tirage en Croix en 3 cartes retournables en 3D** (carte par carte ou via le bouton **Tout révéler**) reflétant votre état réel : *I · Atout Actuel*, *II · Angle Mort IA* et *III · Épreuve du Croupier* adaptée à votre faille prioritaire (validée avec `+20 jetons` par jour puis réentraînement libre).
    - En dessous, les 12 Arcanes tactiques du désert affichent leur statut en direct (`ACTIF` ou `À RENFORCER`) et peuvent être forgés avec les jetons d’entraînement.
 
 ---
@@ -45,7 +45,8 @@ La fonctionnalité **Le Salon du Mirage** est intégrée au cœur de **Namib —
 ---
 
 ## 5. Comment lancer le projet
-Prérequis : **Node.js 20+**
+- **Dépôt Git public** : https://github.com/majdoubimarame01-source/Nuit-de-l-info-2026
+- **Prérequis** : **Node.js 20+**
 
 ```powershell
 npm install

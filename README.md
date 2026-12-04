@@ -1,8 +1,13 @@
-# Namib · compagnon de terrain et serveur MCP
+# Namib — Compagnon de terrain · Casino IA & Serveur MCP
 
-Namib relie directement son application web principale (cockpit de vigilance, réserve d’eau, parcours GPS, jumeau du camp et Salon du Mirage) à un serveur **Model Context Protocol (MCP)** complet supportant **deux transports** :
-- **Transport HTTP Streamable (`/mcp`)** intégré au serveur web (`npm start`) — idéal pour les clients MCP HTTP et le déploiement en ligne.
-- **Transport stdio** (`npm run mcp`) — idéal pour Claude Desktop, Cursor, Codex ou tout client MCP local.
+Application PWA hors ligne pour l’expédition et la gestion du risque en milieu désertique (Nuit de l’Info 2026), intégrant directement deux défis au cœur du projet principal :
+
+1. **Défi CGI — All in sur l’expérience utilisateur (*Le Salon du Mirage*)** : détournement ludique et pédagogique du casino (`0 €` réel) combinant **Critère de Kelly**, **Ruine du Joueur** (Monte-Carlo 100 trajectoires), **Bluff d’asymétrie**, **Tirage en croix 3 cartes & 12 Arcanes TCG**, **Croupier IA adaptatif**, plus **7 bonus Casino** (page 404 vectorielle `/roulette-introuvable`, sons Web Audio, Dés aléatoires, 5 avatars, Easter Eggs `777` et `Quinte Flush Royale`). Voir le guide jury complet : [GUIDE_JURY_CASINO.md](./GUIDE_JURY_CASINO.md).
+2. **Défi Campus Saint Denis — IA qu’à demander (*Serveur MCP*)** : serveur **Model Context Protocol (MCP)** branché en temps réel sur l’application via **deux transports** :
+   - **Transport HTTP Streamable (`/mcp`)** intégré au serveur web (`npm start`) — prêt pour les clients MCP HTTP et le déploiement en ligne.
+   - **Transport stdio** (`npm run mcp`) — prêt pour Claude Desktop, Cursor, Codex ou tout client MCP local.
+
+Dépôt Git public : **https://github.com/majdoubimarame01-source/Nuit-de-l-info-2026**
 
 ---
 
